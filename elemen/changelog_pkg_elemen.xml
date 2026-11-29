@@ -3,6 +3,19 @@
 	<changelog>
 		<element>pkg_elemen</element>
 		<type>package</type>
+		<version>1.22.0</version>
+		<addition>
+			<item><![CDATA[Package: Counter Pro 1.2.0: Slot Machine and Scramble count styles and a Progress Ring.]]></item>
+			<item><![CDATA[Counter Pro 1.2.0: Count Style Slot Machine: every digit spins and they stop one by one, left to right.]]></item>
+			<item><![CDATA[Counter Pro 1.2.0: Count Style Scramble: the digits shuffle and settle in random order.]]></item>
+			<item><![CDATA[Counter Pro 1.2.0: Progress Ring: a ring round the number that fills up with the count, with a maximum (items can set their own), four sizes, three thicknesses and a color that can follow the number's own color, custom color or gradient. Without JavaScript or with reduced motion the ring shows its final state.]]></item>
+			<item><![CDATA[Counter Pro 1.1.0: Box Style: Tile Default, Tile Primary and Tile Secondary, next to Tile Muted.]]></item>
+			<item><![CDATA[Counter Pro 1.1.0: Box Style: Soft Elevated, Outline, Accent Bar, Gradient Border and Glass, the same looks as Card Pro. The accent follows the theme's primary colour and dark sections, and Box Padding works with them too. Their styles are loaded only when used.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>pkg_elemen</element>
+		<type>package</type>
 		<version>1.20.0</version>
 		<addition>
 			<item><![CDATA[Package: Slideshow Pro 1.20.0: background videos from YouTube, Vimeo or video files (with cookie consent and an option to wait for the end), Facebook videos in a lightbox, and five presets.]]></item>

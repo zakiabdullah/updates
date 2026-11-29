@@ -3,6 +3,25 @@
 	<changelog>
 		<element>elemen_counter_pro</element>
 		<type>plugin</type>
+		<version>1.2.0</version>
+		<addition>
+			<item><![CDATA[Count Style Slot Machine: every digit spins and they stop one by one, left to right.]]></item>
+			<item><![CDATA[Count Style Scramble: the digits shuffle and settle in random order.]]></item>
+			<item><![CDATA[Progress Ring: a ring round the number that fills up with the count, with a maximum (items can set their own), four sizes, three thicknesses and a color that can follow the number's own color, custom color or gradient. Without JavaScript or with reduced motion the ring shows its final state.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>elemen_counter_pro</element>
+		<type>plugin</type>
+		<version>1.1.0</version>
+		<addition>
+			<item><![CDATA[Box Style: Tile Default, Tile Primary and Tile Secondary, next to Tile Muted.]]></item>
+			<item><![CDATA[Box Style: Soft Elevated, Outline, Accent Bar, Gradient Border and Glass, the same looks as Card Pro. The accent follows the theme's primary colour and dark sections, and Box Padding works with them too. Their styles are loaded only when used.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>elemen_counter_pro</element>
+		<type>plugin</type>
 		<version>1.0.0</version>
 		<change>
 			<item><![CDATA[First stable release. From 1.0, setting names and values only change in a new major version; minor versions add features and patch versions fix bugs.]]></item>
