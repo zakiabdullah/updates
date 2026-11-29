@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <updates>
 	<update>
-		<name>Elemen: Counter Pro 1.3.0</name>
-		<description>Elemen: Counter Pro 1.3.0 1.23.0</description>
+		<name>Elemen: Countdown Pro 1.1.0</name>
+		<description>Elemen: Countdown Pro 1.1.0 1.24.0</description>
 		<element>pkg_elemen</element>
 		<type>package</type>
 		<client>site</client>
-		<version>1.23.0</version>
+		<version>1.24.0</version>
 		<infourl title="Elemen">https://www.webmonsta.com</infourl>
 		<changelogurl>https://updates.webmonsta.com/elemen/changelog_pkg_elemen.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/pkg_elemen-1.23.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/pkg_elemen-1.24.0.zip</downloadurl>
 		</downloads>
-		<sha512>cd6062d65c6cbb9c78e02cf6763c5229b2188a3cfc8e56469ebc4f2a17d6a21514885cf2458a1fc3783489b7605645b84d9c267a4408ee78b5401565a92e4120</sha512>
+		<sha512>e3b2b33e8f97251bf429f53d6e528e795b66e90603c5c13e49ed05ef5cb3f325c7ec19d4e3d7f528efcc9abf802e7f1d6bf08d269c2d4f26ce4849b74bca00a3</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -31,7 +31,7 @@
 		<downloads>
 			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_alert_pro-1.15.0.zip</downloadurl>
 		</downloads>
-		<sha512>fd628189a0e7e5790d9de794ba12bf781aeba83466b059584e73f402f62da80d0ed9c8851e6026f923bec4470b199250dc17f969f213d7e3e7c589470623e388</sha512>
+		<sha512>e8dc4a26f96bc718751740b22fb70b85f3960e13ac912a0c7494973830c768531be77edcbad88cfbe6f624f9593e7b46d8ff51007524b351bd3fa39f2bbae48f</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -50,7 +50,7 @@
 		<downloads>
 			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_background_pro-2.0.0.zip</downloadurl>
 		</downloads>
-		<sha512>c4a2da357e3120739d1ac7ae56be622f0b8721312a1203ac987d813ccf04e25d277dd30fe6b29255cb255ce1bdab38fa5c87f40912f5cc9fe223e7c01b11a41e</sha512>
+		<sha512>146de753ea05f0a10d3686bcb195b178aa94258429278c6e88a0c48af9251914a0b18babe989ed7f580f18a3eca58055ffb2d17dc06e3ab91ccd90827450501b</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -69,7 +69,7 @@
 		<downloads>
 			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_card_pro-1.16.0.zip</downloadurl>
 		</downloads>
-		<sha512>0e0bd83f0f885f9e10ab965906221a4ae0b0c7b8385a6b839727b34fee2f9eea3561def3cecef5df821f8ec4560185ef5409c1db242c881d3688f479f07509b9</sha512>
+		<sha512>c680adf48341c9e5fa9bd8fec140bebaf5bb65ae52adec2dcdc90dff442645e8e8da919f0a0cb37e84e4a86f7965ac206b03225e57cb93c2cc0dfafaadcb2415</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -77,18 +77,18 @@
 	</update>
 	<update>
 		<name>Elemen Countdown Pro</name>
-		<description>Elemen Countdown Pro 1.0.0</description>
+		<description>Elemen Countdown Pro 1.1.0</description>
 		<element>elemen_countdown_pro</element>
 		<type>plugin</type>
 		<folder>system</folder>
 		<client>site</client>
-		<version>1.0.0</version>
+		<version>1.1.0</version>
 		<infourl title="Elemen">https://www.webmonsta.com</infourl>
 		<changelogurl>https://updates.webmonsta.com/elemen/changelog_elemen_countdown_pro.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_countdown_pro-1.0.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_countdown_pro-1.1.0.zip</downloadurl>
 		</downloads>
-		<sha512>383c64fe62b2b285362040aa05b25e32d32496d0f6feaf4e4199b2f78f870259f4b8ac96c7558095c313cbe0d48a1e8092bfee27f67cd6528dad671c0d7eddc4</sha512>
+		<sha512>dfe2e3ac03e0e4b84207df386783c773e8fd97e8166ed257dd6887fe301103b7807141f7b8bafc2aa4210bbce5bcf4c25a147625663fd45f4850b47ee4c3bde3</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -107,7 +107,7 @@
 		<downloads>
 			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_counter_pro-1.3.0.zip</downloadurl>
 		</downloads>
-		<sha512>67975b33e7b2607aa82ce1b72fa3f3b2ffc324af2af3ad9efcbc73ce8c21f5cecdd7a2e85acdc6b8bc732e4179e566fe78d38b555db922887778d66310af341a</sha512>
+		<sha512>3d493ac27387ba49c198ef1fbb4f7376f31f534e6762aefaf3b48ba6ce781f9d7391540d275c1ff11052801093eff4db53eccd7eec4d51a6c4a1bb67fece004c</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -126,7 +126,7 @@
 		<downloads>
 			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_docman_pro-1.11.0.zip</downloadurl>
 		</downloads>
-		<sha512>ed189e2d626a444160f26289aefd444c85d4a4941735d7efb91ad8429b0b210d5a8bd1089757b93fe867dadd9a8179bc8deafdbcc9f4e0251908a5c99b1fa9b6</sha512>
+		<sha512>0aa72abaacebbfcb52634a066214beed90f2ff08b711b775620ad619e97c2986d9dbc57ff6200bb588c1e8958dd98111058a582665f3ada84cdc87e07244a026</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -145,7 +145,7 @@
 		<downloads>
 			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_flipbox_pro-1.0.0.zip</downloadurl>
 		</downloads>
-		<sha512>1f45ec07c427871fcd43abe5a9d425767d9f381f501534b1381d2dbedd7289512ee2287ea1c9bbda5fdc818124a351caddc5b4b66ca5b221a2a677920945d943</sha512>
+		<sha512>ab07b3654eb2a83b2a41a856f0405db07fccf877a8145eac340bff923e23369d3dff0af269e91fbf2d209392d447313f828340a74cc97666f33a2ea6529c6bf1</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -164,7 +164,7 @@
 		<downloads>
 			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_grid_pro-1.0.0.zip</downloadurl>
 		</downloads>
-		<sha512>9c5ec3a52e659acd3881bbf60af94e57d28dbaedca8cf4eab26ed6554da566ca8e73de0c03f370de0a2dcad08f9ed79a9b49083ddcffd6af28a9b0921d98a25d</sha512>
+		<sha512>55e2e1a7b0b902033d79798939d7cf00351254cf163190c9230ba804db1c11b90e293848613587c8522a0aa785dff1097f5914887797a11045021891f43aed0b</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -183,7 +183,7 @@
 		<downloads>
 			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_header_pro-2.0.0.zip</downloadurl>
 		</downloads>
-		<sha512>4d9cb01c588acd03b25b65048b38eacf3b76b4a7176ca024e3a35be4cf4b6225bb2944a6d86d25c1d520a7b2dfc96b38bcf6e8798a77388ff0c732df154ea7f5</sha512>
+		<sha512>7ca8905fd1edece4aee34c65d600bd6f79b83af92a4408f92d90c1714dbad8d85adcc69fff3796fd384855c78f6ded96937b9b78cf5e101e32150b58199656fe</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -202,7 +202,7 @@
 		<downloads>
 			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_heading_pro-1.2.0.zip</downloadurl>
 		</downloads>
-		<sha512>be76df8871c7e4c3360f53f3e171c242929ab7689c7067a6d6b441f36bedf15409203909455d92a408fb24d8e864c3ea9ee4176652bf9dad23029f8d53dcbf8f</sha512>
+		<sha512>5d7f61e5476ca4cb0c32f19a9154ec8f051102e3c7a1b9a15c4773a9fed6475e6660cce679e991ef59aaf557c2b643a0680b52aaa6a28db3b45a59cee39974b3</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -221,7 +221,7 @@
 		<downloads>
 			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_icon_pro-1.3.0.zip</downloadurl>
 		</downloads>
-		<sha512>1856189d90ffe94091ac1ce1aeba19d552fd6d4d2a4597b752e7854383426627626c59c7666149824b7ab150d289e734fa74bd075bdde07e044d6cabac6ab2ab</sha512>
+		<sha512>ea1744c19382a00dc431402d841179e0bec82a1a78f856f38d09fbcfde1d8bfa920118d1f9a64c1fcd75f7888b889e9768ae19cceaf4e620920c553616a104e8</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -240,7 +240,7 @@
 		<downloads>
 			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_marquee_pro-1.1.0.zip</downloadurl>
 		</downloads>
-		<sha512>e393053aa5016c3a6f509ed889082b703bbe3fa0a637bce8a635fc471e2520a54978725fada540b0421b69e5429e92b9ae66d823d8a524f7599efdbd1ac2407d</sha512>
+		<sha512>101ac0bbd7c4570718787033ae4428b1e88db7230415cdb8822dd90aa2517a250fdc1ec182089e4da38228dc20ae77fe572efff72a14b18b11d5e3b00b870f10</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -259,7 +259,7 @@
 		<downloads>
 			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_pricing_pro-1.5.0.zip</downloadurl>
 		</downloads>
-		<sha512>2ddb0c87450f80028526976e8e135169a8d390d0de7b9dca8c6c841664cb0c65c28f429b2e700921544f90e804e7a4f4bb1e544c9c45ea0926f6c174f0e18bd6</sha512>
+		<sha512>2219c70159f09f195cb9b4023a80f2954dc5c314986b7c4f71136fe0b0731c29f60c5b9b90543b185fcb4eacecfa4ae9d715f0484de85ea825a823afc47ffb1c</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -278,7 +278,7 @@
 		<downloads>
 			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_progress_pro-1.0.0.zip</downloadurl>
 		</downloads>
-		<sha512>83c3aebf59d592a9af215fa1322d8fa244e648b959944790d645820433d5ba192c408f844ef7ecd4be79110e91e5b941f4117ad791c6a60903e574e3b3f832b5</sha512>
+		<sha512>e69a8b9cb5510e9ac17faa2bf93a4d4dd35b60b53e86e6c5e405d6331d5370fbd0179652f3fdb354473217319c32e6a0109de5996d65bdadeaa345288c41bc9c</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -297,7 +297,7 @@
 		<downloads>
 			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_shapes_pro-1.0.0.zip</downloadurl>
 		</downloads>
-		<sha512>70c0805d4ebc182a302a0c6a1aa0866dbfa9a87a6733602f32f19be4f0102b2ad3a7e2b6fbdfeba7d8e2f7a568506bdfccb367aeb080c7a07155dd2dea04be41</sha512>
+		<sha512>98622396d1d892bb55de616fa2127276d08b4323ec468ebb269f112f5103fb0e1f1f5db6ad91e2f2d2ecb044ebe8a15179c62305d86929a23362f8e79491fa2d</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -316,7 +316,7 @@
 		<downloads>
 			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_slideshow_pro-1.20.0.zip</downloadurl>
 		</downloads>
-		<sha512>8f93dde6a3ca322732f93c95e0826d95334a831adc2bf1cd20164156c38287bf536dacddf9b67b6d4969e054fdf372e77dcf8c9f0830955c035dc07881bcdfb0</sha512>
+		<sha512>3a00ef37c9d3a6f2075760cf15947e99063655c0d0ffc929bbd21543c859e9a92086ec23a7d1311ff767c01036998ff3824bb4c9d02b2349935423c561e7762d</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -335,7 +335,7 @@
 		<downloads>
 			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_table_pro-1.3.0.zip</downloadurl>
 		</downloads>
-		<sha512>211b063171b01907a7bfb7d639b8b7ceddd38afedc1b088b1019ae0738c1eef3891a180194487c15850e69edbfe265eb02c62fef4a238566d21bdb769de5adcd</sha512>
+		<sha512>aabc08f89bf7ee5216083d6a69738be0a912987e15c18f6e14dc55aa4d946df2806e4bb1b1bfe787aa9d8136182a84114a6d65a46b14073a0ac9fe1a5ec82435</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -354,7 +354,7 @@
 		<downloads>
 			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_tabs_pro-1.0.0.zip</downloadurl>
 		</downloads>
-		<sha512>a7aad0702ea14ae280ae41cccff6cca323f4de00f65620339b8a55d9549c4117cbcb9bd7d08b93c60c8336d9beae3e412430cd3c9084fb5d97342c99606ff15b</sha512>
+		<sha512>c082395fc55e3bad8a757bd093d394a7e66360422377e41db5814a091449e539babeb9b8806720abaacbdc84894da4c3d761030a04bf80d073d58c1c7eeceae9</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -373,7 +373,7 @@
 		<downloads>
 			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_timeline_pro-1.0.0.zip</downloadurl>
 		</downloads>
-		<sha512>cb242ec2e8d259010a652ed445eed3a4bf27c7357b7057766f0413721ec7a9b5579ec30ce8febb5c13defb327b9036d30c7df91a0a24c889ef7f58a1b810f5fc</sha512>
+		<sha512>60fe746345e9d97453bba2627fc391301ac946ab071ed7482cbe54cfd45c29caeefc60d7296705f08804ea10967e22c940cd20ea5bd5932ee82efc6ec704c7fe</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>

@@ -3,6 +3,14 @@
 	<changelog>
 		<element>elemen_countdown_pro</element>
 		<type>plugin</type>
+		<version>1.1.0</version>
+		<addition>
+			<item><![CDATA[Style Flip clock: every digit is a card of two halves, as on a split-flap board. When a digit changes, the top half of the old one folds down and the bottom half of the new one drops into place. Box Style colours the cards; in dark sections Muted and Card Default cards turn dark so the numbers stay readable. Screen readers get the numbers as text, and with reduced motion the digits change without folding. Flip cards stays as it was.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>elemen_countdown_pro</element>
+		<type>plugin</type>
 		<version>1.0.0</version>
 		<change>
 			<item><![CDATA[First stable release. From 1.0, setting names and values only change in a new major version; minor versions add features and patch versions fix bugs.]]></item>

@@ -3,6 +3,15 @@
 	<changelog>
 		<element>pkg_elemen</element>
 		<type>package</type>
+		<version>1.24.0</version>
+		<addition>
+			<item><![CDATA[Package: Countdown Pro 1.1.0: Flip clock style, split-flap cards for every digit.]]></item>
+			<item><![CDATA[Countdown Pro 1.1.0: Style Flip clock: every digit is a card of two halves, as on a split-flap board. When a digit changes, the top half of the old one folds down and the bottom half of the new one drops into place. Box Style colours the cards; in dark sections Muted and Card Default cards turn dark so the numbers stay readable. Screen readers get the numbers as text, and with reduced motion the digits change without folding. Flip cards stays as it was.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>pkg_elemen</element>
+		<type>package</type>
 		<version>1.23.0</version>
 		<change>
 			<item><![CDATA[Package: Counter Pro 1.3.0: its CSS classes start with ctr- instead of cp-, so they no longer clash with Card Pro.]]></item>
