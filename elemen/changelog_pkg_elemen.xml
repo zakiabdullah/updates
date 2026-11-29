@@ -3,6 +3,15 @@
 	<changelog>
 		<element>pkg_elemen</element>
 		<type>package</type>
+		<version>1.22.1</version>
+		<fix>
+			<item><![CDATA[Package: Counter Pro 1.2.1: Card Default, Tile Default and Tile Muted boxes are readable in dark sections.]]></item>
+			<item><![CDATA[Counter Pro 1.2.1: Box Style Card Default, Tile Default and Tile Muted in dark sections: the text stayed white on a white box. These boxes now become a soft see-through surface there, like the Elemen box styles, so the text can be read.]]></item>
+		</fix>
+	</changelog>
+	<changelog>
+		<element>pkg_elemen</element>
+		<type>package</type>
 		<version>1.22.0</version>
 		<addition>
 			<item><![CDATA[Package: Counter Pro 1.2.0: Slot Machine and Scramble count styles and a Progress Ring.]]></item>

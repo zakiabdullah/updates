@@ -3,6 +3,14 @@
 	<changelog>
 		<element>elemen_counter_pro</element>
 		<type>plugin</type>
+		<version>1.2.1</version>
+		<fix>
+			<item><![CDATA[Box Style Card Default, Tile Default and Tile Muted in dark sections: the text stayed white on a white box. These boxes now become a soft see-through surface there, like the Elemen box styles, so the text can be read.]]></item>
+		</fix>
+	</changelog>
+	<changelog>
+		<element>elemen_counter_pro</element>
+		<type>plugin</type>
 		<version>1.2.0</version>
 		<addition>
 			<item><![CDATA[Count Style Slot Machine: every digit spins and they stop one by one, left to right.]]></item>
