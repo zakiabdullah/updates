@@ -3,6 +3,14 @@
 	<changelog>
 		<element>elemen_slideshow_pro</element>
 		<type>plugin</type>
+		<version>1.20.1</version>
+		<fix>
+			<item><![CDATA[A slideshow at the end of a column kept a 20px gap below it, which showed the section color as a band under the slideshow. The small script that marks the slideshow as ready is now inside the element, so it stays the last item of the column.]]></item>
+		</fix>
+	</changelog>
+	<changelog>
+		<element>elemen_slideshow_pro</element>
+		<type>plugin</type>
 		<version>1.20.0</version>
 		<addition>
 			<item><![CDATA[Background videos per slide from YouTube, Vimeo or a video file (MP4, WebM): muted, without controls, loaded only when the slide is shown and faded in once playing; the image is the poster. Videos pause with the Pause button, off-screen and in hidden tabs. YouTube uses youtube-nocookie.com and Vimeo Do Not Track.]]></item>
