@@ -3,6 +3,17 @@
 	<changelog>
 		<element>elemen_progress_pro</element>
 		<type>plugin</type>
+		<version>1.1.0</version>
+		<addition>
+			<item><![CDATA[Stacked bar: one bar with every item as a part, e.g. a budget or a vote, in the next theme color unless the item has its own, with a legend (kept for screen readers when hidden). A Total sets the value of the whole bar; empty, the parts fill it.]]></item>
+			<item><![CDATA[Segments: split a bar into 2 to 20 blocks, e.g. a score out of 10. A label inside the bar moves above it.]]></item>
+			<item><![CDATA[Gauge: a needle on the half circle that turns to the value, with the value below.]]></item>
+			<item><![CDATA[Icon per item (UIkit, or Lucide with Icon Pro 1.4): in the middle of a circle or before the title of a bar.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>elemen_progress_pro</element>
+		<type>plugin</type>
 		<version>1.0.0</version>
 		<change>
 			<item><![CDATA[First stable release. From 1.0, setting names and values only change in a new major version; minor versions add features and patch versions fix bugs.]]></item>
