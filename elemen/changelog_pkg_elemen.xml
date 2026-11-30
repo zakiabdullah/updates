@@ -3,6 +3,18 @@
 	<changelog>
 		<element>pkg_elemen</element>
 		<type>package</type>
+		<version>1.29.0</version>
+		<addition>
+			<item><![CDATA[Package: Timeline Pro 1.1.0: roadmap status, image and video lightbox, Show More, and mouse dragging and an In progress start for horizontal timelines.]]></item>
+			<item><![CDATA[Timeline Pro 1.1.0: Roadmap status per item: Done, In progress or Planned. Done markers turn green, the In progress marker pulses (still with reduced motion), Planned markers are hollow, and the line after In progress and Planned items is dashed. An option shows the status as a label in the card (English and Malay, from the language files).]]></item>
+			<item><![CDATA[Timeline Pro 1.1.0: Lightbox: images can open in a lightbox, and an item can have a video (YouTube, Vimeo or a video file) that plays in a lightbox from its image or from a Play video link.]]></item>
+			<item><![CDATA[Timeline Pro 1.1.0: Show More: show only the first items, with a "Show 3 more" button for the rest. Without JavaScript every item shows. Not for the horizontal layout.]]></item>
+			<item><![CDATA[Timeline Pro 1.1.0: Horizontal layout: drag it sideways with the mouse, and it starts at the In progress item when there is one.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>pkg_elemen</element>
+		<type>package</type>
 		<version>1.28.1</version>
 		<fix>
 			<item><![CDATA[Package: Slideshow Pro 1.20.1: no gap (a band in the section color) below a slideshow at the end of a column.]]></item>
