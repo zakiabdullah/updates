@@ -3,6 +3,16 @@
 	<changelog>
 		<element>elemen_shapes_pro</element>
 		<type>plugin</type>
+		<version>1.2.0</version>
+		<addition>
+			<item><![CDATA[Repeat: the shape side by side, 1 to 10 times, e.g. three smaller waves. Works with flip, invert, Flow and Custom SVG.]]></item>
+			<item><![CDATA[Opacity: let the section's image, video or color show through the shape.]]></item>
+			<item><![CDATA[Custom Color takes a gradient as well as a color, with YOOtheme's own color picker. Colors saved before stay as they are.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>elemen_shapes_pro</element>
+		<type>plugin</type>
 		<version>1.1.0</version>
 		<addition>
 			<item><![CDATA[Eight new shapes, 25 in all: Ripple (Layered), Sine Waves, Curves (Asymmetric, Layered), Triangles (Layered), Fan (Layered), Tab (Rounded), Steps and Torn Paper.]]></item>

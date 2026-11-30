@@ -3,6 +3,17 @@
 	<changelog>
 		<element>pkg_elemen</element>
 		<type>package</type>
+		<version>1.27.0</version>
+		<addition>
+			<item><![CDATA[Package: Shape Dividers Pro 1.2.0: Repeat, Opacity and a gradient for Custom Color.]]></item>
+			<item><![CDATA[Shape Dividers Pro 1.2.0: Repeat: the shape side by side, 1 to 10 times, e.g. three smaller waves. Works with flip, invert, Flow and Custom SVG.]]></item>
+			<item><![CDATA[Shape Dividers Pro 1.2.0: Opacity: let the section's image, video or color show through the shape.]]></item>
+			<item><![CDATA[Shape Dividers Pro 1.2.0: Custom Color takes a gradient as well as a color, with YOOtheme's own color picker. Colors saved before stay as they are.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>pkg_elemen</element>
+		<type>package</type>
 		<version>1.26.0</version>
 		<addition>
 			<item><![CDATA[Package: Shape Dividers Pro 1.1.0: eight new shapes (25 in all), Flow animation and Height Tablet.]]></item>
