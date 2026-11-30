@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <updates>
 	<update>
-		<name>Elemen: Countdown Pro 1.1.0</name>
-		<description>Elemen: Countdown Pro 1.1.0 1.24.0</description>
+		<name>Elemen: Grid Pro 1.1.0</name>
+		<description>Elemen: Grid Pro 1.1.0 1.25.0</description>
 		<element>pkg_elemen</element>
 		<type>package</type>
 		<client>site</client>
-		<version>1.24.0</version>
+		<version>1.25.0</version>
 		<infourl title="Elemen">https://www.webmonsta.com</infourl>
 		<changelogurl>https://updates.webmonsta.com/elemen/changelog_pkg_elemen.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/pkg_elemen-1.24.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/pkg_elemen-1.25.0.zip</downloadurl>
 		</downloads>
-		<sha512>e3b2b33e8f97251bf429f53d6e528e795b66e90603c5c13e49ed05ef5cb3f325c7ec19d4e3d7f528efcc9abf802e7f1d6bf08d269c2d4f26ce4849b74bca00a3</sha512>
+		<sha512>5a1ffab56b5bd551a958134ba8e8c94b78848c22bb05eda34fcec7c5a24c442d5458b9bc53dc2af172127c709c4e5197daf4d8402d7d7497868f70a4f62cedc2</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>

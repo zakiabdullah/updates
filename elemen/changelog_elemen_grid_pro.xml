@@ -3,6 +3,15 @@
 	<changelog>
 		<element>elemen_grid_pro</element>
 		<type>plugin</type>
+		<version>1.1.0</version>
+		<addition>
+			<item><![CDATA[Visitors can sort items by title or meta, ascending or descending, with the original order available.]]></item>
+			<item><![CDATA[Tag filters can allow multiple selections and match items with any or all selected tags.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>elemen_grid_pro</element>
+		<type>plugin</type>
 		<version>1.0.0</version>
 		<change>
 			<item><![CDATA[First stable release. From 1.0, setting names and values only change in a new major version; minor versions add features and patch versions fix bugs.]]></item>
