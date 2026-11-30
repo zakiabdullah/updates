@@ -3,6 +3,21 @@
 	<changelog>
 		<element>pkg_elemen</element>
 		<type>package</type>
+		<version>1.31.0</version>
+		<addition>
+			<item><![CDATA[Package: Flip Box Pro 1.1.0: Cube, Door, Circle reveal and Wipe effects, Auto-flip, Hover Tilt and badges.]]></item>
+			<item><![CDATA[Flip Box Pro 1.1.0: Four effects: Cube (the box turns sideways as a 3D cube), Door (the front swings open on its hinge), Circle reveal and Wipe.]]></item>
+			<item><![CDATA[Flip Box Pro 1.1.0: Auto-flip: each box turns once when it scrolls into view and then turns back, one after the other, to show that there is a back. Not with reduced motion, and never for a box the visitor has turned or points at.]]></item>
+			<item><![CDATA[Flip Box Pro 1.1.0: Hover Tilt: the box leans towards the mouse pointer.]]></item>
+			<item><![CDATA[Flip Box Pro 1.1.0: Badge per item on the front, e.g. Popular or New: a ribbon across the corner or a label in it, in a theme color.]]></item>
+		</addition>
+		<change>
+			<item><![CDATA[Flip Box Pro 1.1.0: Delay Between Items now sets the gap between boxes for Auto-flip (it had no effect before).]]></item>
+		</change>
+	</changelog>
+	<changelog>
+		<element>pkg_elemen</element>
+		<type>package</type>
 		<version>1.30.0</version>
 		<addition>
 			<item><![CDATA[Package: Progress Bar Pro 1.1.0: stacked bars with a legend, segments, a gauge needle and icons.]]></item>

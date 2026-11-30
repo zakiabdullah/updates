@@ -3,6 +3,20 @@
 	<changelog>
 		<element>elemen_flipbox_pro</element>
 		<type>plugin</type>
+		<version>1.1.0</version>
+		<addition>
+			<item><![CDATA[Four effects: Cube (the box turns sideways as a 3D cube), Door (the front swings open on its hinge), Circle reveal and Wipe.]]></item>
+			<item><![CDATA[Auto-flip: each box turns once when it scrolls into view and then turns back, one after the other, to show that there is a back. Not with reduced motion, and never for a box the visitor has turned or points at.]]></item>
+			<item><![CDATA[Hover Tilt: the box leans towards the mouse pointer.]]></item>
+			<item><![CDATA[Badge per item on the front, e.g. Popular or New: a ribbon across the corner or a label in it, in a theme color.]]></item>
+		</addition>
+		<change>
+			<item><![CDATA[Delay Between Items now sets the gap between boxes for Auto-flip (it had no effect before).]]></item>
+		</change>
+	</changelog>
+	<changelog>
+		<element>elemen_flipbox_pro</element>
+		<type>plugin</type>
 		<version>1.0.0</version>
 		<change>
 			<item><![CDATA[First stable release. From 1.0, setting names and values only change in a new major version; minor versions add features and patch versions fix bugs.]]></item>
