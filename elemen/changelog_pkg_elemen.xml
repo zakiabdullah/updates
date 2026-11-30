@@ -3,6 +3,18 @@
 	<changelog>
 		<element>pkg_elemen</element>
 		<type>package</type>
+		<version>1.28.0</version>
+		<addition>
+			<item><![CDATA[Package: Tabs Pro 1.1.0: Showcase view, autoplay with a progress line, FAQ structured data, and Slide sideways and Zoom tab animations.]]></item>
+			<item><![CDATA[Tabs Pro 1.1.0: Showcase view: the items as an accordion on one side and the open item's image large on the other (right or left), with one item always open. Below 960px it is an accordion with the images in the panels.]]></item>
+			<item><![CDATA[Tabs Pro 1.1.0: Autoplay for tabs and the showcase: the next item opens by itself after an interval (2 to 30 seconds, 6 by default), with a progress line on the open item. It pauses while the pointer or keyboard focus is on the element, off screen and in hidden browser tabs, and stops for good once a visitor picks an item. Off with reduced motion and in the accordion on small screens.]]></item>
+			<item><![CDATA[Tabs Pro 1.1.0: FAQ structured data: an option adds FAQPage data (JSON-LD) for search engines, with the titles as questions and the text as answers.]]></item>
+			<item><![CDATA[Tabs Pro 1.1.0: Slide sideways and Zoom tab animations. Slide sideways follows the direction of the new tab.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>pkg_elemen</element>
+		<type>package</type>
 		<version>1.27.0</version>
 		<addition>
 			<item><![CDATA[Package: Shape Dividers Pro 1.2.0: Repeat, Opacity and a gradient for Custom Color.]]></item>
