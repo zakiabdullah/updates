@@ -3,8 +3,20 @@
 	<changelog>
 		<element>pkg_elemen</element>
 		<type>package</type>
+		<version>1.26.0</version>
+		<addition>
+			<item><![CDATA[Package: Shape Dividers Pro 1.1.0: eight new shapes (25 in all), Flow animation and Height Tablet.]]></item>
+			<item><![CDATA[Shape Dividers Pro 1.1.0: Eight new shapes, 25 in all: Ripple (Layered), Sine Waves, Curves (Asymmetric, Layered), Triangles (Layered), Fan (Layered), Tab (Rounded), Steps and Torn Paper.]]></item>
+			<item><![CDATA[Shape Dividers Pro 1.1.0: Flow animation: the shape moves sideways without end, joined to its mirror image so the loop has no seam. Works with every shape, Custom SVG included, and the three speeds.]]></item>
+			<item><![CDATA[Shape Dividers Pro 1.1.0: Height Tablet: a height below 960px, between Height and Height Phone. Phone falls back to Tablet, and Tablet to Height, when left empty.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>pkg_elemen</element>
+		<type>package</type>
 		<version>1.25.0</version>
 		<addition>
+			<item><![CDATA[Package: Grid Pro 1.1.0: sorting and multi-tag filters.]]></item>
 			<item><![CDATA[Grid Pro 1.1.0: Visitors can sort items by title or meta, ascending or descending, with the original order available.]]></item>
 			<item><![CDATA[Grid Pro 1.1.0: Tag filters can allow multiple selections and match items with any or all selected tags.]]></item>
 		</addition>

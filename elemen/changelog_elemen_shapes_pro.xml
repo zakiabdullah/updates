@@ -3,6 +3,16 @@
 	<changelog>
 		<element>elemen_shapes_pro</element>
 		<type>plugin</type>
+		<version>1.1.0</version>
+		<addition>
+			<item><![CDATA[Eight new shapes, 25 in all: Ripple (Layered), Sine Waves, Curves (Asymmetric, Layered), Triangles (Layered), Fan (Layered), Tab (Rounded), Steps and Torn Paper.]]></item>
+			<item><![CDATA[Flow animation: the shape moves sideways without end, joined to its mirror image so the loop has no seam. Works with every shape, Custom SVG included, and the three speeds.]]></item>
+			<item><![CDATA[Height Tablet: a height below 960px, between Height and Height Phone. Phone falls back to Tablet, and Tablet to Height, when left empty.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>elemen_shapes_pro</element>
+		<type>plugin</type>
 		<version>1.0.0</version>
 		<change>
 			<item><![CDATA[First stable release. From 1.0, setting names and values only change in a new major version; minor versions add features and patch versions fix bugs.]]></item>
