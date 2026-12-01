@@ -3,6 +3,14 @@
 	<changelog>
 		<element>pkg_terjemah</element>
 		<type>package</type>
+		<version>1.6.1</version>
+		<addition>
+			<item><![CDATA[The Articles - Categories module shows translated category names and descriptions, subcategories included.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>pkg_terjemah</element>
+		<type>package</type>
 		<version>1.6.0</version>
 		<addition>
 			<item><![CDATA[Smart Search: translated article categories and tags get their own search result in each translation language, as articles do, and translated custom field values that Smart Search indexes are searchable in article results.]]></item>
