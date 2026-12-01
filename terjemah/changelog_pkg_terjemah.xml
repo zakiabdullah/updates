@@ -3,6 +3,21 @@
 	<changelog>
 		<element>pkg_terjemah</element>
 		<type>package</type>
+		<version>1.6.0</version>
+		<addition>
+			<item><![CDATA[Smart Search: translated article categories and tags get their own search result in each translation language, as articles do, and translated custom field values that Smart Search indexes are searchable in article results.]]></item>
+			<item><![CDATA[Smart Search: translated results are updated as soon as a translation is saved, deleted, restored, replaced or imported; purging and rebuilding the index is no longer needed.]]></item>
+			<item><![CDATA[Older article modules (Latest Articles, Most Read, Articles - Category, Related Items, and Articles - Newsflash with content events off) show translated article titles, intro text and category names. Articles are translated as com_content's articles list loads them, before a module shortens titles, prepares intro text or groups articles, so other modules built on that list are translated too.]]></item>
+		</addition>
+		<fix>
+			<item><![CDATA[Smart Search: translated results follow their original when it is unpublished, published, has its access changed or is deleted (before, they stayed searchable).]]></item>
+			<item><![CDATA[Smart Search: "Optimise" in Smart Search no longer removes translated results. Updating converts the existing ones.]]></item>
+			<item><![CDATA[Articles - Newsflash with content events on: the translated intro text is prepared by content plugins and has its images removed when the module hides images, as the original.]]></item>
+		</fix>
+	</changelog>
+	<changelog>
+		<element>pkg_terjemah</element>
+		<type>package</type>
 		<version>1.5.1</version>
 		<fix>
 			<item><![CDATA[Smart Search indexing reads Joomla's positional index event arguments without deprecated numeric access, and builds article routes with integer IDs.]]></item>
