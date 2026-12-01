@@ -3,6 +3,20 @@
 	<changelog>
 		<element>pkg_elemen</element>
 		<type>package</type>
+		<version>1.32.0</version>
+		<addition>
+			<item><![CDATA[Package: Header Pro 2.1.0: Sticky Logo, Button Icon and Button Effect, a Back to Top button with a progress ring, and announcement texts that take turns, with Show From and Show Until dates.]]></item>
+			<item><![CDATA[Header Pro 2.1.0: Sticky Logo: a different logo while the navbar is sticky (with Show: Always, once the page is scrolled), e.g. a smaller logo or only its icon, cross-fading with the logo. An optional inverse sticky logo for light text on a dark tint. With Sticky Height it shrinks like the logo.]]></item>
+			<item><![CDATA[Header Pro 2.1.0: Button Icon: a Lucide icon (or a UIkit icon or icon font) before or after the header button text, when Icon Pro is installed.]]></item>
+			<item><![CDATA[Header Pro 2.1.0: Button Effect: Pulse, Shine or Glow, every few seconds or once after the page loads; off for visitors who prefer less motion.]]></item>
+			<item><![CDATA[Header Pro 2.1.0: Back to Top: a round button in a bottom corner (right or left) that appears once the page is scrolled a set distance, with a ring that fills as visitors read: in the primary or secondary colour, a primary-to-secondary gradient or the colours of the scroll progress bar, on a background, muted, primary or secondary button. On all pages or on articles only. Scrolls up smoothly (at once for visitors who prefer less motion); from the keyboard, focus moves to the start of the page.]]></item>
+			<item><![CDATA[Header Pro 2.1.0: Announcement Bar: up to three texts, each with its own link, take turns with a fade or a slide up every 3 to 15 seconds. They wait while the pointer or keyboard focus is on the bar, and a pause button stops them; for visitors who prefer less motion they start paused. The bar keeps the height of the longest text, so the page never jumps.]]></item>
+			<item><![CDATA[Header Pro 2.1.0: Announcement Bar: Show From and Show Until dates, in the site's time zone.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>pkg_elemen</element>
+		<type>package</type>
 		<version>1.31.0</version>
 		<addition>
 			<item><![CDATA[Package: Flip Box Pro 1.1.0: Cube, Door, Circle reveal and Wipe effects, Auto-flip, Hover Tilt and badges.]]></item>
