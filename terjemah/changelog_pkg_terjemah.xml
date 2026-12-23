@@ -3,6 +3,15 @@
 	<changelog>
 		<element>pkg_terjemah</element>
 		<type>package</type>
+		<version>1.6.3</version>
+		<addition>
+			<item><![CDATA[The dashboard warns when Terjemah cannot be updated: no Download Key, a Download Key that is not a license key, or a disabled or missing update site, with a button to the update site. When a new version is available it says so, and what an error 403 means.]]></item>
+			<item><![CDATA[The dashboard footer shows the last four characters of the Download Key in use, with a link to change it.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>pkg_terjemah</element>
+		<type>package</type>
 		<version>1.6.2</version>
 		<change>
 			<item><![CDATA[Updates now come from webmonsta.com and need your license key: enter it as the Download Key of Terjemah under System > Update Sites. Sites that update to this version from the old update server are moved over by Joomla, and installed copies keep working without a key; only new updates and downloads need one.]]></item>
