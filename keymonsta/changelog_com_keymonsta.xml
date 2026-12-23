@@ -3,6 +3,17 @@
 	<changelog>
 		<element>com_keymonsta</element>
 		<type>component</type>
+		<version>1.1.0</version>
+		<addition>
+			<item><![CDATA[Release upload API: a build pipeline (for example GitHub Actions) sends a release ZIP with a token, and KeyMonsta checks it like the release form does and adds it unpublished. Nothing reaches customers until you publish it. A version that already exists is refused, so running a pipeline again changes nothing.]]></item>
+			<item><![CDATA[API tokens on the dashboard (super users only): one per pipeline, shown once, stored as hashes, with the date each was last used. A wrong token counts towards the same limit of failed attempts as downloads.]]></item>
+			<item><![CDATA[Dashboard list of releases waiting to be published, and who added each one.]]></item>
+			<item><![CDATA[Import on the Products page: add many products at once from a list of full extension names and titles (e.g. plg_system_example | Example).]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>com_keymonsta</element>
+		<type>component</type>
 		<version>1.0.0</version>
 		<addition>
 			<item><![CDATA[First stable release: products and releases, license keys shown once and stored as hashes, a Joomla update server for each product, protected downloads with a limit on failed attempts, and KeyMonsta's own updates through Joomla's updater.]]></item>
