@@ -3,6 +3,29 @@
 	<changelog>
 		<element>pkg_elemen</element>
 		<type>package</type>
+		<version>1.34.0</version>
+		<addition>
+			<item><![CDATA[Package: Pricing Pro 1.6.0: a comparison table (built from the features or custom rows, with a sticky head and a plan picker on phones), feature tips, automatic yearly savings, struck-through original prices and promo lines, yearly prices shown per month, a one-time option, Icon Pro icons and marks, a switch for up to three currencies and optional structured data.]]></item>
+			<item><![CDATA[Pricing Pro 1.6.0: Comparison Table: below the cards or instead of them, one column per plan. Rows come from the plans' features (Auto; lines such as "Storage: 5 GB" share a row and show their value) or from Custom rows with groups, checks, crosses and text.]]></item>
+			<item><![CDATA[Pricing Pro 1.6.0: The table head shows each plan's name, badge, price (following the Monthly / Yearly switch) and button, and can stay in view while scrolling, below a sticky header.]]></item>
+			<item><![CDATA[Pricing Pro 1.6.0: On phones the table scrolls sideways with the feature column fixed, or a plan picker shows one plan at a time.]]></item>
+			<item><![CDATA[Pricing Pro 1.6.0: Feature tips: text after "::" shows as an info icon with a tooltip, in the cards and the table.]]></item>
+			<item><![CDATA[Pricing Pro 1.6.0: Yearly savings worked out from each plan's prices ("Save 17%"), and {percent} in the switch badge for the largest saving.]]></item>
+			<item><![CDATA[Pricing Pro 1.6.0: Original prices struck through before the price, and a promo line above it.]]></item>
+			<item><![CDATA[Pricing Pro 1.6.0: Yearly prices shown per month, with a "Billed $290 yearly" line.]]></item>
+			<item><![CDATA[Pricing Pro 1.6.0: A third billing option for one-time prices, e.g. Lifetime.]]></item>
+			<item><![CDATA[Pricing Pro 1.6.0: With Icon Pro installed: a Lucide icon per plan, and Lucide check and cross icons for the features.]]></item>
+			<item><![CDATA[Pricing Pro 1.6.0: A currency switch with up to three currencies, each plan with its own prices per currency; the visitor's choice is remembered across the site.]]></item>
+			<item><![CDATA[Pricing Pro 1.6.0: Structured data: the plans and their prices as schema.org Product and Offer for search engines.]]></item>
+		</addition>
+		<fix>
+			<item><![CDATA[Package: Pricing Pro: Default and Muted cards are readable again in Primary and Secondary sections.]]></item>
+			<item><![CDATA[Pricing Pro 1.6.0: Default and Muted cards in Primary or Secondary sections showed their title, badge and button in light colours on the light card. They now use the theme's colours for cards on light sections.]]></item>
+		</fix>
+	</changelog>
+	<changelog>
+		<element>pkg_elemen</element>
+		<type>package</type>
 		<version>1.33.0</version>
 		<addition>
 			<item><![CDATA[Package: Animated Background Pro 2.1.0: Floating Shapes with stars, hexagons, diamonds, hearts, plus signs, blobs and squiggles, a custom image or an Icon Pro icon, several shapes at once, Rise/Fall/Drift/Float movement with sway, sizes, Outline and Soft styles, and Snowfall, Bokeh and Confetti presets.]]></item>
