@@ -3,6 +3,18 @@
 	<changelog>
 		<element>com_keymonsta</element>
 		<type>component</type>
+		<version>1.2.0</version>
+		<addition>
+			<item><![CDATA["Publish all" on the dashboard's Waiting to Publish card, after a confirmation.]]></item>
+			<item><![CDATA["Email to customer" on the key page: sends the customer message, with the key, to the license's email address through Joomla's mail settings. Only possible for 15 minutes after the key is shown; the key is taken from the session, never from the request.]]></item>
+			<item><![CDATA[Dashboard figures: active licenses, licenses expiring in 30 days, expired, revoked, downloads in the last 30 days, and per product the latest version, active licenses and recent downloads. Each figure opens the matching license list.]]></item>
+			<item><![CDATA["Expiring in 30 days" status filter on the Licenses page.]]></item>
+			<item><![CDATA[Export CSV on the Licenses page: the licenses the list shows, with its filters, without keys (only their last four characters). Cells that a spreadsheet would read as a formula are made safe.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>com_keymonsta</element>
+		<type>component</type>
 		<version>1.1.0</version>
 		<addition>
 			<item><![CDATA[Release upload API: a build pipeline (for example GitHub Actions) sends a release ZIP with a token, and KeyMonsta checks it like the release form does and adds it unpublished. Nothing reaches customers until you publish it. A version that already exists is refused, so running a pipeline again changes nothing.]]></item>
