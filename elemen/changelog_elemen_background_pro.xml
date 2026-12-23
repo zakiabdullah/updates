@@ -3,6 +3,21 @@
 	<changelog>
 		<element>elemen_background_pro</element>
 		<type>plugin</type>
+		<version>2.1.0</version>
+		<addition>
+			<item><![CDATA[Floating Shapes: Stars, Hexagons, Diamonds, Hearts, Plus Signs, Blobs and Squiggles, a Custom Image (an SVG, or a PNG or WebP with transparency, in the palette colors) and, with Icon Pro installed, any Lucide icon.]]></item>
+			<item><![CDATA[Floating Shapes: "Choose several..." to mix only the shapes you check.]]></item>
+			<item><![CDATA[Floating Shapes: Movement (Rise, Fall, Drift Left, Drift Right, Float in Place), Sway, Shape Size (Mixed, Small, Medium, Large) and Shape Style (Solid, Outline, Soft).]]></item>
+			<item><![CDATA[Snowfall, Bokeh and Confetti presets.]]></item>
+			<item><![CDATA[All new shape options in each Scene Editor layer too.]]></item>
+		</addition>
+		<change>
+			<item><![CDATA[Existing sections keep their exact look: new options are off until chosen.]]></item>
+		</change>
+	</changelog>
+	<changelog>
+		<element>elemen_background_pro</element>
+		<type>plugin</type>
 		<version>2.0.0</version>
 		<addition>
 			<item><![CDATA[Optional Scene Editor with up to three visual layers, editable presets, per-layer palettes, intensity, speed, position and direction, plus Auto/Light/Dark appearance and mobile behaviour.]]></item>

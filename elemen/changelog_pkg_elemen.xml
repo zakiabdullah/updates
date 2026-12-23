@@ -3,6 +3,22 @@
 	<changelog>
 		<element>pkg_elemen</element>
 		<type>package</type>
+		<version>1.33.0</version>
+		<addition>
+			<item><![CDATA[Package: Animated Background Pro 2.1.0: Floating Shapes with stars, hexagons, diamonds, hearts, plus signs, blobs and squiggles, a custom image or an Icon Pro icon, several shapes at once, Rise/Fall/Drift/Float movement with sway, sizes, Outline and Soft styles, and Snowfall, Bokeh and Confetti presets.]]></item>
+			<item><![CDATA[Animated Background Pro 2.1.0: Floating Shapes: Stars, Hexagons, Diamonds, Hearts, Plus Signs, Blobs and Squiggles, a Custom Image (an SVG, or a PNG or WebP with transparency, in the palette colors) and, with Icon Pro installed, any Lucide icon.]]></item>
+			<item><![CDATA[Animated Background Pro 2.1.0: Floating Shapes: "Choose several..." to mix only the shapes you check.]]></item>
+			<item><![CDATA[Animated Background Pro 2.1.0: Floating Shapes: Movement (Rise, Fall, Drift Left, Drift Right, Float in Place), Sway, Shape Size (Mixed, Small, Medium, Large) and Shape Style (Solid, Outline, Soft).]]></item>
+			<item><![CDATA[Animated Background Pro 2.1.0: Snowfall, Bokeh and Confetti presets.]]></item>
+			<item><![CDATA[Animated Background Pro 2.1.0: All new shape options in each Scene Editor layer too.]]></item>
+		</addition>
+		<change>
+			<item><![CDATA[Animated Background Pro 2.1.0: Existing sections keep their exact look: new options are off until chosen.]]></item>
+		</change>
+	</changelog>
+	<changelog>
+		<element>pkg_elemen</element>
+		<type>package</type>
 		<version>1.32.0</version>
 		<addition>
 			<item><![CDATA[Package: Header Pro 2.1.0: Sticky Logo, Button Icon and Button Effect, a Back to Top button with a progress ring, and announcement texts that take turns, with Show From and Show Until dates.]]></item>
