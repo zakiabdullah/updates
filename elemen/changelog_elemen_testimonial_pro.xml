@@ -3,6 +3,14 @@
 	<changelog>
 		<element>elemen_testimonial_pro</element>
 		<type>plugin</type>
+		<version>1.0.1</version>
+		<change>
+			<item><![CDATA[Updates now come from webmonsta.com and need a license key: enter it as the Download Key of this element under System > Update Sites. Sites that update to this version from the old update server are moved over by Joomla; the installed element keeps working without a key. With the Elemen package, the package's key covers every element.]]></item>
+		</change>
+	</changelog>
+	<changelog>
+		<element>elemen_testimonial_pro</element>
+		<type>plugin</type>
 		<version>1.0.0</version>
 		<addition>
 			<item><![CDATA[First release: customer quotes with a name, role, photo (or initials), company logo, star rating (halves too, or out of another number such as 9/10), date and source with a link; in a grid, masonry or as a large quote; Default, Muted, Outline, Glass or no cards, a quote mark, quote sizes and Read more for long quotes; star color and size, photo position, size and shape; an average rating summary with the number of reviews. Cards stay readable in sections of another tone.]]></item>

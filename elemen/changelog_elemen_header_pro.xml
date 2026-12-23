@@ -3,6 +3,14 @@
 	<changelog>
 		<element>elemen_header_pro</element>
 		<type>plugin</type>
+		<version>2.1.1</version>
+		<change>
+			<item><![CDATA[Updates now come from webmonsta.com and need a license key: enter it as the Download Key of this element under System > Update Sites. Sites that update to this version from the old update server are moved over by Joomla; the installed element keeps working without a key. With the Elemen package, the package's key covers every element.]]></item>
+		</change>
+	</changelog>
+	<changelog>
+		<element>elemen_header_pro</element>
+		<type>plugin</type>
 		<version>2.1.0</version>
 		<addition>
 			<item><![CDATA[Sticky Logo: a different logo while the navbar is sticky (with Show: Always, once the page is scrolled), e.g. a smaller logo or only its icon, cross-fading with the logo. An optional inverse sticky logo for light text on a dark tint. With Sticky Height it shrinks like the logo.]]></item>

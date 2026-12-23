@@ -3,6 +3,14 @@
 	<changelog>
 		<element>elemen_hotspot_pro</element>
 		<type>plugin</type>
+		<version>1.0.1</version>
+		<change>
+			<item><![CDATA[Updates now come from webmonsta.com and need a license key: enter it as the Download Key of this element under System > Update Sites. Sites that update to this version from the old update server are moved over by Joomla; the installed element keeps working without a key. With the Elemen package, the package's key covers every element.]]></item>
+		</change>
+	</changelog>
+	<changelog>
+		<element>elemen_hotspot_pro</element>
+		<type>plugin</type>
 		<version>1.0.0</version>
 		<addition>
 			<item><![CDATA[First release: an image with hotspots placed in percent, each with a title, text, an image and a link or button in its popup. Markers as a dot (with a pulse), plus sign, number or icon (UIkit or Icon Pro), in the primary color, white, dark or any color, and per hotspot; the marker size and the popup width, style and side.]]></item>

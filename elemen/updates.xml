@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <updates>
 	<update>
-		<name>Elemen: Hotspot Pro 1.0.0</name>
-		<description>Elemen: Hotspot Pro 1.0.0 1.37.0</description>
+		<name>Elemen: Alert Pro 1.15.1, Animated Background Pro 2.1.1, Before/After Pro 1.0.1 and 19 more</name>
+		<description>Elemen: Alert Pro 1.15.1, Animated Background Pro 2.1.1, Before/After Pro 1.0.1 and 19 more 1.38.0</description>
 		<element>pkg_elemen</element>
 		<type>package</type>
 		<client>site</client>
-		<version>1.37.0</version>
+		<version>1.38.0</version>
 		<infourl title="Elemen">https://www.webmonsta.com</infourl>
 		<changelogurl>https://updates.webmonsta.com/elemen/changelog_pkg_elemen.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/pkg_elemen-1.37.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/pkg_elemen-1.38.0.zip</downloadurl>
 		</downloads>
-		<sha512>ab3802b961d31d2c8181008eaf03309ca966095026cc15410199bc77966b2c76bcb800e1ab6e4a74000e7ba88516d44bf5bcfed966d87844da01022477a81ed9</sha512>
+		<sha512>b33f10e38d4feceb6933ee83987094ad32f670787db447c0607088fa7d8e56999b44537d0a37c9508a8679b9972e82cd7bb7154a3f5f045235c8055910f09a30</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -20,18 +20,18 @@
 	</update>
 	<update>
 		<name>Elemen Alert Pro</name>
-		<description>Elemen Alert Pro 1.15.0</description>
+		<description>Elemen Alert Pro 1.15.1</description>
 		<element>elemen_alert_pro</element>
 		<type>plugin</type>
 		<folder>system</folder>
 		<client>site</client>
-		<version>1.15.0</version>
+		<version>1.15.1</version>
 		<infourl title="Elemen">https://www.webmonsta.com</infourl>
 		<changelogurl>https://updates.webmonsta.com/elemen/changelog_elemen_alert_pro.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_alert_pro-1.15.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_alert_pro-1.15.1.zip</downloadurl>
 		</downloads>
-		<sha512>749bfe322d14b10fec126e685de0195cd0a7354e51618b026b10977e58bbd156afdb73b38ab71c3926fe59f73ef47d16b75cfcf972a760bf3439181df97d1a3e</sha512>
+		<sha512>0ea113ef981f290aea3ab2a625a2b8f61add3a5305dedb5d456c6cd50eedf2ac74a8ebe83432af6d44036e49080eef3f6f82acc6a3c557ad6c828ea74bd4b9c0</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -39,18 +39,18 @@
 	</update>
 	<update>
 		<name>Elemen Animated Background Pro</name>
-		<description>Elemen Animated Background Pro 2.1.0</description>
+		<description>Elemen Animated Background Pro 2.1.1</description>
 		<element>elemen_background_pro</element>
 		<type>plugin</type>
 		<folder>system</folder>
 		<client>site</client>
-		<version>2.1.0</version>
+		<version>2.1.1</version>
 		<infourl title="Elemen">https://www.webmonsta.com</infourl>
 		<changelogurl>https://updates.webmonsta.com/elemen/changelog_elemen_background_pro.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_background_pro-2.1.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_background_pro-2.1.1.zip</downloadurl>
 		</downloads>
-		<sha512>dfb65ed927ff9fa365d30f850a49b09fba0426411c520d9f807f7ceca923fad7f48bfcd60c3a238fa78fd5fd88f7f24fe459e1053d6e5a6eb0905f6b98c8a37d</sha512>
+		<sha512>b4f462b2522ecc470d8c738346a20e6bd19d26c91da359589418d2919c8dfe06ca413e67484191a41a3fa1dd6d857a0dbfd9ab4e305afdba81c56c4c52d7be64</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -58,18 +58,18 @@
 	</update>
 	<update>
 		<name>Elemen Before/After Pro</name>
-		<description>Elemen Before/After Pro 1.0.0</description>
+		<description>Elemen Before/After Pro 1.0.1</description>
 		<element>elemen_before_after_pro</element>
 		<type>plugin</type>
 		<folder>system</folder>
 		<client>site</client>
-		<version>1.0.0</version>
+		<version>1.0.1</version>
 		<infourl title="Elemen">https://www.webmonsta.com</infourl>
 		<changelogurl>https://updates.webmonsta.com/elemen/changelog_elemen_before_after_pro.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_before_after_pro-1.0.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_before_after_pro-1.0.1.zip</downloadurl>
 		</downloads>
-		<sha512>f24c635fb886e47cda41f146aa392f0f77082b0a62ff4d16e2b523810508fcc8c760f7c3965ed8944b2c763e5363ee88dc5e9871e81d0a7d6ae1620445a7b9f0</sha512>
+		<sha512>0347448f3088c6a02ae7f1e4532e10110a2dbd79896335f5422b92939d1b786161fba0c065121b260124b46a786bd4d77ec242d981c7cdc83915c3ae9b3ef454</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -77,18 +77,18 @@
 	</update>
 	<update>
 		<name>Elemen Card Pro</name>
-		<description>Elemen Card Pro 1.16.0</description>
+		<description>Elemen Card Pro 1.16.1</description>
 		<element>elemen_card_pro</element>
 		<type>plugin</type>
 		<folder>system</folder>
 		<client>site</client>
-		<version>1.16.0</version>
+		<version>1.16.1</version>
 		<infourl title="Elemen">https://www.webmonsta.com</infourl>
 		<changelogurl>https://updates.webmonsta.com/elemen/changelog_elemen_card_pro.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_card_pro-1.16.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_card_pro-1.16.1.zip</downloadurl>
 		</downloads>
-		<sha512>0a8236497c593978e5185df81e0cb7303a7798cf2522f96731e982190963c57b1f8a4190c2c5cb1def81cf826fb969e74def81c3ca9a822e39f237a718fb2429</sha512>
+		<sha512>fece36762dec7c6c4449b51f1cff4e46bf1e6489e134926df9709538dbfd0943ea3dd857cb5dbab977a778a35397f3dfa75f797fc4dc9a5c0eafc48719f20d86</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -96,18 +96,18 @@
 	</update>
 	<update>
 		<name>Elemen Countdown Pro</name>
-		<description>Elemen Countdown Pro 1.1.0</description>
+		<description>Elemen Countdown Pro 1.1.1</description>
 		<element>elemen_countdown_pro</element>
 		<type>plugin</type>
 		<folder>system</folder>
 		<client>site</client>
-		<version>1.1.0</version>
+		<version>1.1.1</version>
 		<infourl title="Elemen">https://www.webmonsta.com</infourl>
 		<changelogurl>https://updates.webmonsta.com/elemen/changelog_elemen_countdown_pro.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_countdown_pro-1.1.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_countdown_pro-1.1.1.zip</downloadurl>
 		</downloads>
-		<sha512>90540869b67c8492488bec591d3501b45014f3fb8f1117f20e7d6b5d024d4d95d98dcfde078b59162f1b89d811f5c2eebb253520e1507e2d0af1c86edc1c90e8</sha512>
+		<sha512>142bb7052ef033eccfa02a97cbdd89c74d0db3d148a7f06e18386ee276d0f0308d3d28ff71a5ffecd506c62539ac5dedfbd337990cbcb06b784835f782fb0656</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -115,18 +115,18 @@
 	</update>
 	<update>
 		<name>Elemen Counter Pro</name>
-		<description>Elemen Counter Pro 1.3.0</description>
+		<description>Elemen Counter Pro 1.3.1</description>
 		<element>elemen_counter_pro</element>
 		<type>plugin</type>
 		<folder>system</folder>
 		<client>site</client>
-		<version>1.3.0</version>
+		<version>1.3.1</version>
 		<infourl title="Elemen">https://www.webmonsta.com</infourl>
 		<changelogurl>https://updates.webmonsta.com/elemen/changelog_elemen_counter_pro.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_counter_pro-1.3.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_counter_pro-1.3.1.zip</downloadurl>
 		</downloads>
-		<sha512>b4f450d3101ad81f88295c1386627248c653335904fc4bdcdbcdd56b4f34bdc9c0dd9e208b273cd032380d5db572583698ad833624f96c578c2dd69fd34e33f6</sha512>
+		<sha512>63b4fe76fd640c90def18645fe82f1dc6477dddd0635a197123f7395f0e35ecb75f32523dbce6ebc8eb655c21398435dfa0f2b2e58a3fb57622fea07db3d0b78</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -134,18 +134,18 @@
 	</update>
 	<update>
 		<name>Elemen DOCman Pro</name>
-		<description>Elemen DOCman Pro 1.11.0</description>
+		<description>Elemen DOCman Pro 1.11.1</description>
 		<element>elemen_docman_pro</element>
 		<type>plugin</type>
 		<folder>system</folder>
 		<client>site</client>
-		<version>1.11.0</version>
+		<version>1.11.1</version>
 		<infourl title="Elemen">https://www.webmonsta.com</infourl>
 		<changelogurl>https://updates.webmonsta.com/elemen/changelog_elemen_docman_pro.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_docman_pro-1.11.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_docman_pro-1.11.1.zip</downloadurl>
 		</downloads>
-		<sha512>ddeca29ba5f298cbca3531b6ce7a8fd4b9dec8029ccb9d35be552bc0d91785444b5b0bcc4972749aac22e60e8f69c046aa8944df13e63b3511a0dd028f06e7eb</sha512>
+		<sha512>6aa222d597adcbf09d92f1ab6e86c31c9f5b40be1a62c0d54b03dd33a3188ed8231bf6c68edfc142d21e9c3b623576ce9045e0a5ac76634d3cc60ef16e56877e</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -153,18 +153,18 @@
 	</update>
 	<update>
 		<name>Elemen Flip Box Pro</name>
-		<description>Elemen Flip Box Pro 1.1.0</description>
+		<description>Elemen Flip Box Pro 1.1.1</description>
 		<element>elemen_flipbox_pro</element>
 		<type>plugin</type>
 		<folder>system</folder>
 		<client>site</client>
-		<version>1.1.0</version>
+		<version>1.1.1</version>
 		<infourl title="Elemen">https://www.webmonsta.com</infourl>
 		<changelogurl>https://updates.webmonsta.com/elemen/changelog_elemen_flipbox_pro.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_flipbox_pro-1.1.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_flipbox_pro-1.1.1.zip</downloadurl>
 		</downloads>
-		<sha512>4b7c6af937aac0c92ed8c971c04fef2b767e134a4347471f620386df0b593b80c14ff279940847806731fdba8d4aecd748f56ac9bf0cd2d16c71f8b29db5f348</sha512>
+		<sha512>fa5d4cae64d7494d5bc4f1ac41b3797f0be6738f6e74b48ac6bc01467736e6694a4fc7044e89611cbff3ad9fe890cef722ba5d20d7d0caf0e03620c438063681</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -172,18 +172,18 @@
 	</update>
 	<update>
 		<name>Elemen Grid Pro</name>
-		<description>Elemen Grid Pro 1.1.0</description>
+		<description>Elemen Grid Pro 1.1.1</description>
 		<element>elemen_grid_pro</element>
 		<type>plugin</type>
 		<folder>system</folder>
 		<client>site</client>
-		<version>1.1.0</version>
+		<version>1.1.1</version>
 		<infourl title="Elemen">https://www.webmonsta.com</infourl>
 		<changelogurl>https://updates.webmonsta.com/elemen/changelog_elemen_grid_pro.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_grid_pro-1.1.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_grid_pro-1.1.1.zip</downloadurl>
 		</downloads>
-		<sha512>3b30d1a0108d7987146ce31bcff079c5244d0a810abc948919487dfd6307e383d77672162b9c7e5172a2103e05ab35f9b2cff1a11f78010de1a27cbf52a5aeeb</sha512>
+		<sha512>5d9489a15408ecd7523c92a7cd06ebbc7230a63b9aede1a0bbd6ac3fa6a9b6eaa755dfe2b35426df6a59075ec6e1f3970e63eb65a28572a1afccbc59bc2cdd34</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -191,18 +191,18 @@
 	</update>
 	<update>
 		<name>Elemen Header Pro</name>
-		<description>Elemen Header Pro 2.1.0</description>
+		<description>Elemen Header Pro 2.1.1</description>
 		<element>elemen_header_pro</element>
 		<type>plugin</type>
 		<folder>system</folder>
 		<client>site</client>
-		<version>2.1.0</version>
+		<version>2.1.1</version>
 		<infourl title="Elemen">https://www.webmonsta.com</infourl>
 		<changelogurl>https://updates.webmonsta.com/elemen/changelog_elemen_header_pro.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_header_pro-2.1.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_header_pro-2.1.1.zip</downloadurl>
 		</downloads>
-		<sha512>43fcbcd0ac8b9a7921d356d4266f3746f30617ab153036ed332ccac7c7ffedfbd916985e34ce0e2fb856bb00a038e9cdbc5850a4c75286a9ac1c91d8daabe912</sha512>
+		<sha512>3deb037de100ec0221061c8553e56f64c2a308ada7aa31fab3d79a67a72315fcb4dfc87566318af6b70a0afc50cc6818a8469dd4d3fb166555faaaa89c7a9412</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -210,18 +210,18 @@
 	</update>
 	<update>
 		<name>Elemen Heading Pro</name>
-		<description>Elemen Heading Pro 1.2.0</description>
+		<description>Elemen Heading Pro 1.2.1</description>
 		<element>elemen_heading_pro</element>
 		<type>plugin</type>
 		<folder>system</folder>
 		<client>site</client>
-		<version>1.2.0</version>
+		<version>1.2.1</version>
 		<infourl title="Elemen">https://www.webmonsta.com</infourl>
 		<changelogurl>https://updates.webmonsta.com/elemen/changelog_elemen_heading_pro.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_heading_pro-1.2.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_heading_pro-1.2.1.zip</downloadurl>
 		</downloads>
-		<sha512>62e2285339cda7ccef6409a52c52d52fecea79f3feb21c890e4a3654888b7c0f621d6f77d3377a25cbd943483c47e1981ca499ed1aad0518e70e089d26ee8277</sha512>
+		<sha512>5c5df2dceb646d1eb59b311787432b8cfc19fc331b07247caafcf538ba10501dbfa0589649c03b058a807dae020f0a3af7165dae30558e11b360e78ed80b0ebd</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -229,18 +229,18 @@
 	</update>
 	<update>
 		<name>Elemen Hotspot Pro</name>
-		<description>Elemen Hotspot Pro 1.0.0</description>
+		<description>Elemen Hotspot Pro 1.0.1</description>
 		<element>elemen_hotspot_pro</element>
 		<type>plugin</type>
 		<folder>system</folder>
 		<client>site</client>
-		<version>1.0.0</version>
+		<version>1.0.1</version>
 		<infourl title="Elemen">https://www.webmonsta.com</infourl>
 		<changelogurl>https://updates.webmonsta.com/elemen/changelog_elemen_hotspot_pro.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_hotspot_pro-1.0.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_hotspot_pro-1.0.1.zip</downloadurl>
 		</downloads>
-		<sha512>57e021e2525a2d157db8919fa5ac3a2f5d76baf3721f3910c9bd107172b9d55456d386dbf743bb059867f63ee24f653b6500e87e25993f4641dfa5ed277cb6b9</sha512>
+		<sha512>86d4700dbb7ac304f9dde97c9e1b8a57831f99877d3d1188b5149b1d611ff2ebe0dda0f2bf8aba6b97ce67bfb5508841454b8e87c43a1a6514a83ab13cd9885e</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -248,18 +248,18 @@
 	</update>
 	<update>
 		<name>Elemen Icon Pro</name>
-		<description>Elemen Icon Pro 1.4.0</description>
+		<description>Elemen Icon Pro 1.4.1</description>
 		<element>elemen_icon_pro</element>
 		<type>plugin</type>
 		<folder>system</folder>
 		<client>site</client>
-		<version>1.4.0</version>
+		<version>1.4.1</version>
 		<infourl title="Elemen">https://www.webmonsta.com</infourl>
 		<changelogurl>https://updates.webmonsta.com/elemen/changelog_elemen_icon_pro.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_icon_pro-1.4.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_icon_pro-1.4.1.zip</downloadurl>
 		</downloads>
-		<sha512>022017819f60207ab2cd36473763977a9c1a4dc951584b05cbca1521fc49c5b19cf06b03a289611c0b78b3d7bfd7a22b012c06fcba46ab52e022c26125936297</sha512>
+		<sha512>acbb2808d041e553a0558995b6973c15a369b68c05dd1631448eca097830b39fd2d5edcfd46825ca30ba2d5d1ea10135cad123c44b5a58bc2c0863ce9a4d1c63</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -267,18 +267,18 @@
 	</update>
 	<update>
 		<name>Elemen Marquee Pro</name>
-		<description>Elemen Marquee Pro 1.1.0</description>
+		<description>Elemen Marquee Pro 1.1.1</description>
 		<element>elemen_marquee_pro</element>
 		<type>plugin</type>
 		<folder>system</folder>
 		<client>site</client>
-		<version>1.1.0</version>
+		<version>1.1.1</version>
 		<infourl title="Elemen">https://www.webmonsta.com</infourl>
 		<changelogurl>https://updates.webmonsta.com/elemen/changelog_elemen_marquee_pro.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_marquee_pro-1.1.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_marquee_pro-1.1.1.zip</downloadurl>
 		</downloads>
-		<sha512>5bceb88b7c96562b40382a5d31f90686d374a8ae7ddb8a11263cdf32bcd1ef97aef70d342cdf1e94e1df934735cbe6c62e12148cf8f078e99bc81b839e22a285</sha512>
+		<sha512>36f6b7501dd86cdc3acd72bf68f79c8ec74766c0276ac02870264e4aac3b55e8d2de2c4204d9cce6451b3662f891b42c3b40877cfa5e3174a8e837363173aa5c</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -286,18 +286,18 @@
 	</update>
 	<update>
 		<name>Elemen Pricing Pro</name>
-		<description>Elemen Pricing Pro 1.6.0</description>
+		<description>Elemen Pricing Pro 1.6.1</description>
 		<element>elemen_pricing_pro</element>
 		<type>plugin</type>
 		<folder>system</folder>
 		<client>site</client>
-		<version>1.6.0</version>
+		<version>1.6.1</version>
 		<infourl title="Elemen">https://www.webmonsta.com</infourl>
 		<changelogurl>https://updates.webmonsta.com/elemen/changelog_elemen_pricing_pro.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_pricing_pro-1.6.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_pricing_pro-1.6.1.zip</downloadurl>
 		</downloads>
-		<sha512>b9c73a5ce43487bffd6b7ba538ab0063f5f29fc763a4a33c7a5aeef0e1678b50a488890ad0151311c963f2e20ea0986bc6bdef3fc2b7b6255b07e26802613115</sha512>
+		<sha512>ec0286a35c38538af6bf6f3c842150e1a74ab6a528df94d77694dfe666fb5bfeb03d729231cbd277be8bd7eefa1956e784a3e667a13d2e35e45a35eea9f017f7</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -305,18 +305,18 @@
 	</update>
 	<update>
 		<name>Elemen Progress Bar Pro</name>
-		<description>Elemen Progress Bar Pro 1.1.0</description>
+		<description>Elemen Progress Bar Pro 1.1.1</description>
 		<element>elemen_progress_pro</element>
 		<type>plugin</type>
 		<folder>system</folder>
 		<client>site</client>
-		<version>1.1.0</version>
+		<version>1.1.1</version>
 		<infourl title="Elemen">https://www.webmonsta.com</infourl>
 		<changelogurl>https://updates.webmonsta.com/elemen/changelog_elemen_progress_pro.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_progress_pro-1.1.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_progress_pro-1.1.1.zip</downloadurl>
 		</downloads>
-		<sha512>b8274a29c885e75ee5bf463b13a4200dc8191eb14f1bd3e5dee5fca9b23e00db4751499234c7d8c17ec0a9f9ce1e73bfa27d87ec9bb3aad5b564619fb59340e4</sha512>
+		<sha512>2271803c807dcfa7d4626fd3736d17f848df390d9edeefa707c70929d00b52a53b6ba8343437e5ce47733341b0439992e73d97cdbd13758fcb8af0acf8f965d7</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -324,18 +324,18 @@
 	</update>
 	<update>
 		<name>Elemen Shape Dividers Pro</name>
-		<description>Elemen Shape Dividers Pro 1.2.0</description>
+		<description>Elemen Shape Dividers Pro 1.2.1</description>
 		<element>elemen_shapes_pro</element>
 		<type>plugin</type>
 		<folder>system</folder>
 		<client>site</client>
-		<version>1.2.0</version>
+		<version>1.2.1</version>
 		<infourl title="Elemen">https://www.webmonsta.com</infourl>
 		<changelogurl>https://updates.webmonsta.com/elemen/changelog_elemen_shapes_pro.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_shapes_pro-1.2.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_shapes_pro-1.2.1.zip</downloadurl>
 		</downloads>
-		<sha512>2e27ae8fd60584bd6c50349cc105d2e6e46843d563fd3eabfdd82ca4c7a67d0ba09370f91f99e919b9e17447ee31bf2a8c61d81c1eb3a2120e9279ceb3509f98</sha512>
+		<sha512>f6688fa23b8987bd690a5a8a9109995141c9fcf2097e4e3e2b57df4f77c6ae4923f6af8172ca67858ccffefe1b7c739a31677a17293e8d00c3f1923e631d514b</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -343,18 +343,18 @@
 	</update>
 	<update>
 		<name>Elemen Slideshow Pro</name>
-		<description>Elemen Slideshow Pro 1.20.1</description>
+		<description>Elemen Slideshow Pro 1.20.2</description>
 		<element>elemen_slideshow_pro</element>
 		<type>plugin</type>
 		<folder>system</folder>
 		<client>site</client>
-		<version>1.20.1</version>
+		<version>1.20.2</version>
 		<infourl title="Elemen">https://www.webmonsta.com</infourl>
 		<changelogurl>https://updates.webmonsta.com/elemen/changelog_elemen_slideshow_pro.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_slideshow_pro-1.20.1.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_slideshow_pro-1.20.2.zip</downloadurl>
 		</downloads>
-		<sha512>8aa2e28249031196a3f0748394182d7e0cac5ba2605df354c8cc6082bd4ba0217afd6a65e5f139fb831c77a238c81cb3f605458776c4e98e864e3d01dce016d4</sha512>
+		<sha512>9f609166e95c37bd6bebe6a806e9112d3647cb4821c2d0785daf1690e6b4c03d7e82135aae27b514b1bf08d4684e444927a477b3ef66c81ebdec4f4637651b0d</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -362,18 +362,18 @@
 	</update>
 	<update>
 		<name>Elemen Table Pro</name>
-		<description>Elemen Table Pro 1.3.0</description>
+		<description>Elemen Table Pro 1.3.1</description>
 		<element>elemen_table_pro</element>
 		<type>plugin</type>
 		<folder>system</folder>
 		<client>site</client>
-		<version>1.3.0</version>
+		<version>1.3.1</version>
 		<infourl title="Elemen">https://www.webmonsta.com</infourl>
 		<changelogurl>https://updates.webmonsta.com/elemen/changelog_elemen_table_pro.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_table_pro-1.3.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_table_pro-1.3.1.zip</downloadurl>
 		</downloads>
-		<sha512>d80abe75a75754e3de4e641b654095753e60601fed007243dbbbd69770c7da8d5e6a475b7e3210d14c08822d449d96b978b11f4d7a78b034c5c113d7a03672a7</sha512>
+		<sha512>8c01b8f6c72ad77b70577e04d9c7af30bee1ada9f9b25539a5bdf869796fa3cc472426dac12ed24006b9bf2f257495920435f5f158dc5c52e5df32d34f238779</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -381,18 +381,18 @@
 	</update>
 	<update>
 		<name>Elemen Tabs Pro</name>
-		<description>Elemen Tabs Pro 1.1.0</description>
+		<description>Elemen Tabs Pro 1.1.1</description>
 		<element>elemen_tabs_pro</element>
 		<type>plugin</type>
 		<folder>system</folder>
 		<client>site</client>
-		<version>1.1.0</version>
+		<version>1.1.1</version>
 		<infourl title="Elemen">https://www.webmonsta.com</infourl>
 		<changelogurl>https://updates.webmonsta.com/elemen/changelog_elemen_tabs_pro.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_tabs_pro-1.1.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_tabs_pro-1.1.1.zip</downloadurl>
 		</downloads>
-		<sha512>e50951cfd7d504b9419a354af9b677448fbb17c910c8c8abaf85ab1563cbf4ec97551eda539c4bbf0ddaf47af14426d406d3685184dc26892c96c664282ec280</sha512>
+		<sha512>4b4a5542e9856e044a9f4592c2418d804ec99bb4b219c7e10345582619b1f367a114252dc9df54be23a49b1f5fa81534099116ca83cbc7e639fc1b31850f56d4</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -400,18 +400,18 @@
 	</update>
 	<update>
 		<name>Elemen Testimonial Pro</name>
-		<description>Elemen Testimonial Pro 1.0.0</description>
+		<description>Elemen Testimonial Pro 1.0.1</description>
 		<element>elemen_testimonial_pro</element>
 		<type>plugin</type>
 		<folder>system</folder>
 		<client>site</client>
-		<version>1.0.0</version>
+		<version>1.0.1</version>
 		<infourl title="Elemen">https://www.webmonsta.com</infourl>
 		<changelogurl>https://updates.webmonsta.com/elemen/changelog_elemen_testimonial_pro.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_testimonial_pro-1.0.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_testimonial_pro-1.0.1.zip</downloadurl>
 		</downloads>
-		<sha512>8a108e74cc9e7a179e0737732c365a3dc0b46eaaea32eda093348863e1db400b8633d3ae999d077f4ca0090646419322bc1d7b51cd14406fb23c747af77dcc2d</sha512>
+		<sha512>dace4e28febd3bd64b24635b401d13d37fd7da869119f955cdfec8b6de7d315083638e28dc1bb9b011af457bcf7cf94abc04c9a4e02d91b3b0cfaefe7988cf7b</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
@@ -419,18 +419,18 @@
 	</update>
 	<update>
 		<name>Elemen Timeline Pro</name>
-		<description>Elemen Timeline Pro 1.1.0</description>
+		<description>Elemen Timeline Pro 1.1.1</description>
 		<element>elemen_timeline_pro</element>
 		<type>plugin</type>
 		<folder>system</folder>
 		<client>site</client>
-		<version>1.1.0</version>
+		<version>1.1.1</version>
 		<infourl title="Elemen">https://www.webmonsta.com</infourl>
 		<changelogurl>https://updates.webmonsta.com/elemen/changelog_elemen_timeline_pro.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_timeline_pro-1.1.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/plg_system_elemen_timeline_pro-1.1.1.zip</downloadurl>
 		</downloads>
-		<sha512>b4781f8899185da8d292c6437e75b1ffca78fd89b4b6efa6ae286563b7f89a16384c15fbc854b3e857ea3a3fc275a2440c773a54fe539aa52771e3f685ba5c42</sha512>
+		<sha512>91bc7dc2341838c2b7821cd89bef757bfd2a2dd47563f9189b7b23b3ef686521eae37a4492da9818ab8521bd623f55dd8efbd9b9b543c69bc36c211ef93a3416</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>

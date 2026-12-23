@@ -3,6 +3,14 @@
 	<changelog>
 		<element>elemen_alert_pro</element>
 		<type>plugin</type>
+		<version>1.15.1</version>
+		<change>
+			<item><![CDATA[Updates now come from webmonsta.com and need a license key: enter it as the Download Key of this element under System > Update Sites. Sites that update to this version from the old update server are moved over by Joomla; the installed element keeps working without a key. With the Elemen package, the package's key covers every element.]]></item>
+		</change>
+	</changelog>
+	<changelog>
+		<element>elemen_alert_pro</element>
+		<type>plugin</type>
 		<version>1.15.0</version>
 		<addition>
 			<item><![CDATA[With Icon Pro installed, the icon can be any of Icon Pro's icons (over 2,000 Lucide icons, UIkit icons or an icon font), picked from its gallery in the "Icon (Icon Pro)" field. It takes the alert's icon colour and size.]]></item>

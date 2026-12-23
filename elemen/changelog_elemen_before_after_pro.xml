@@ -3,6 +3,14 @@
 	<changelog>
 		<element>elemen_before_after_pro</element>
 		<type>plugin</type>
+		<version>1.0.1</version>
+		<change>
+			<item><![CDATA[Updates now come from webmonsta.com and need a license key: enter it as the Download Key of this element under System > Update Sites. Sites that update to this version from the old update server are moved over by Joomla; the installed element keeps working without a key. With the Elemen package, the package's key covers every element.]]></item>
+		</change>
+	</changelog>
+	<changelog>
+		<element>elemen_before_after_pro</element>
+		<type>plugin</type>
 		<version>1.0.0</version>
 		<addition>
 			<item><![CDATA[First release: compare a before and an after image with a divider that is dragged, moved with a click or follows the mouse, horizontal or vertical, with a start position, a fixed or automatic aspect ratio, Before and After labels (always or on hover), three handle styles with your own color and line width, an Icon Pro icon on the handle, and full keyboard and screen reader support.]]></item>

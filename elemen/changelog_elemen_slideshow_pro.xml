@@ -3,6 +3,14 @@
 	<changelog>
 		<element>elemen_slideshow_pro</element>
 		<type>plugin</type>
+		<version>1.20.2</version>
+		<change>
+			<item><![CDATA[Updates now come from webmonsta.com and need a license key: enter it as the Download Key of this element under System > Update Sites. Sites that update to this version from the old update server are moved over by Joomla; the installed element keeps working without a key. With the Elemen package, the package's key covers every element.]]></item>
+		</change>
+	</changelog>
+	<changelog>
+		<element>elemen_slideshow_pro</element>
+		<type>plugin</type>
 		<version>1.20.1</version>
 		<fix>
 			<item><![CDATA[A slideshow at the end of a column kept a 20px gap below it, which showed the section color as a band under the slideshow. The small script that marks the slideshow as ready is now inside the element, so it stays the last item of the column.]]></item>

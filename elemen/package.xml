@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <updates>
 	<update>
-		<name>Elemen: Hotspot Pro 1.0.0</name>
-		<description>Elemen: Hotspot Pro 1.0.0 1.37.0</description>
+		<name>Elemen: Alert Pro 1.15.1, Animated Background Pro 2.1.1, Before/After Pro 1.0.1 and 19 more</name>
+		<description>Elemen: Alert Pro 1.15.1, Animated Background Pro 2.1.1, Before/After Pro 1.0.1 and 19 more 1.38.0</description>
 		<element>pkg_elemen</element>
 		<type>package</type>
 		<client>site</client>
-		<version>1.37.0</version>
+		<version>1.38.0</version>
 		<infourl title="Elemen">https://www.webmonsta.com</infourl>
 		<changelogurl>https://updates.webmonsta.com/elemen/changelog_pkg_elemen.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/pkg_elemen-1.37.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://updates.webmonsta.com/elemen/pkg_elemen-1.38.0.zip</downloadurl>
 		</downloads>
-		<sha512>ab3802b961d31d2c8181008eaf03309ca966095026cc15410199bc77966b2c76bcb800e1ab6e4a74000e7ba88516d44bf5bcfed966d87844da01022477a81ed9</sha512>
+		<sha512>b33f10e38d4feceb6933ee83987094ad32f670787db447c0607088fa7d8e56999b44537d0a37c9508a8679b9972e82cd7bb7154a3f5f045235c8055910f09a30</sha512>
 		<targetplatform name="joomla" version="(5|6)\..*"/>
 		<php_minimum>8.1</php_minimum>
 		<maintainer>WebMonsta</maintainer>
