@@ -3,6 +3,35 @@
 	<changelog>
 		<element>com_keymonsta</element>
 		<type>component</type>
+		<version>1.0.0</version>
+		<addition>
+			<item><![CDATA[First stable release: products and releases, license keys shown once and stored as hashes, a Joomla update server for each product, protected downloads with a limit on failed attempts, and KeyMonsta's own updates through Joomla's updater.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>com_keymonsta</element>
+		<type>component</type>
+		<version>0.5.0</version>
+		<addition>
+			<item><![CDATA[Unit tests (PHPUnit) for the license rules, the public URLs, the update and changelog XML, the failed-download limit, release ZIPs (with and without PHP's zip extension) and the storage folder checks. They run on every push and before every release.]]></item>
+			<item><![CDATA[README with installation, setup (including the storage folder on Hostinger), the manifest tags products need, the license rules and security notes; TESTING.md with the manual test checklist; a script that builds a test product for it.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>com_keymonsta</element>
+		<type>component</type>
+		<version>0.4.0</version>
+		<addition>
+			<item><![CDATA[Public update server for each product: the update XML lists every published release (version, SHA-256, Joomla and PHP requirements, stability) and needs no key.]]></item>
+			<item><![CDATA[Protected downloads: the ZIP of a published release is sent only for a key of that product that is active, or expired after the release was made. Anything else gets the same 403. Downloads are logged by license, never by key or address.]]></item>
+			<item><![CDATA[Failed download attempts are limited to 10 per address in 15 minutes; addresses are stored only as a keyed hash.]]></item>
+			<item><![CDATA[Changelog endpoint in Joomla's format, from each release's changelog, shown by Joomla's updater.]]></item>
+			<item><![CDATA[The product edit page shows the manifest tags its ZIPs need (update server and Download Key).]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>com_keymonsta</element>
+		<type>component</type>
 		<version>0.3.1</version>
 		<addition>
 			<item><![CDATA[KeyMonsta updates itself: Joomla's updater shows new versions from https://updates.webmonsta.com/keymonsta, with the changelog.]]></item>
