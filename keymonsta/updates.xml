@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<updates>
+	<update>
+		<name>KeyMonsta</name>
+		<description>KeyMonsta 0.3.1</description>
+		<element>com_keymonsta</element>
+		<type>component</type>
+		<client>administrator</client>
+		<version>0.3.1</version>
+		<infourl title="KeyMonsta">https://webmonsta.com</infourl>
+		<changelogurl>https://updates.webmonsta.com/keymonsta/changelog_com_keymonsta.xml</changelogurl>
+		<downloads>
+			<downloadurl type="full" format="zip">https://updates.webmonsta.com/keymonsta/com_keymonsta-0.3.1.zip</downloadurl>
+		</downloads>
+		<sha512>d32177db340b11523b2964b40f29c65c617ae525570a4ad4331afee2c86643dd6cd04d950f89c27157a3c58e1a77d16493b4c40ce595afbb36c792cbc5bee4d4</sha512>
+		<targetplatform name="joomla" version="(5\.[4-9]|6)\..*"/>
+		<php_minimum>8.2</php_minimum>
+		<maintainer>WebMonsta</maintainer>
+		<maintainerurl>https://webmonsta.com</maintainerurl>
+	</update>
+</updates>

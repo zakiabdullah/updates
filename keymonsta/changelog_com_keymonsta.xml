@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<changelogs>
+	<changelog>
+		<element>com_keymonsta</element>
+		<type>component</type>
+		<version>0.3.1</version>
+		<addition>
+			<item><![CDATA[KeyMonsta updates itself: Joomla's updater shows new versions from https://updates.webmonsta.com/keymonsta, with the changelog.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>com_keymonsta</element>
+		<type>component</type>
+		<version>0.3.0</version>
+		<addition>
+			<item><![CDATA[Licenses: list with search (customer, email, order, the last four characters of a key, or a whole key), status and product filters; create, edit, extend by one year, revoke, activate, regenerate the key, and delete revoked licenses with their download log.]]></item>
+			<item><![CDATA[A new or regenerated key is shown once, with copy buttons and a ready-to-send message for the customer (key, expiry, download link of the latest release and how to add the key in Joomla). Only a SHA-256 hash of the key and its last four characters are stored.]]></item>
+			<item><![CDATA[LicenseService: key generation, hashing and the validity rules (an expired license still downloads releases made before its expiry; a revoked one gets nothing).]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>com_keymonsta</element>
+		<type>component</type>
+		<version>0.2.0</version>
+		<addition>
+			<item><![CDATA[Products: list with search, status and type filters, sorting and pagination; add, edit, publish, unpublish, trash and delete (only products without releases or licenses).]]></item>
+			<item><![CDATA[Releases: list with search, product, status and stability filters; upload a ZIP that is checked (a valid ZIP with a Joomla manifest of the product's type, element and version), stored under a random name outside the web root and hashed with SHA-256. Replacing or deleting a release removes its old file. A new release starts with the Joomla and PHP requirements of the product's previous release. ZIPs are read with PHP's zip extension when the server has it, otherwise with a built-in reader.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>com_keymonsta</element>
+		<type>component</type>
+		<version>0.1.0</version>
+		<addition>
+			<item><![CDATA[Installable skeleton: the component, its database tables (products, releases, licenses, downloads and failed key checks), options for the public base URL and the storage folder, permissions, and a dashboard that checks the storage folder and shows the public URLs.]]></item>
+		</addition>
+	</changelog>
+</changelogs>
