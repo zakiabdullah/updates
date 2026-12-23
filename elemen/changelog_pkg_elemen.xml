@@ -3,6 +3,19 @@
 	<changelog>
 		<element>pkg_elemen</element>
 		<type>package</type>
+		<version>1.36.0</version>
+		<addition>
+			<item><![CDATA[Package: Testimonial Pro 1.0.0, a new element: customer quotes with star ratings, photos or initials, logos, dates, sources and videos, in a grid, masonry, carousel, scrolling wall or as a large quote, with a filter, an average rating summary, Read more for long quotes and structured data for search engines.]]></item>
+			<item><![CDATA[Testimonial Pro 1.0.0: First release: customer quotes with a name, role, photo (or initials), company logo, star rating (halves too, or out of another number such as 9/10), date and source with a link; in a grid, masonry or as a large quote; Default, Muted, Outline, Glass or no cards, a quote mark, quote sizes and Read more for long quotes; star color and size, photo position, size and shape; an average rating summary with the number of reviews. Cards stay readable in sections of another tone.]]></item>
+			<item><![CDATA[Testimonial Pro 1.0.0: A carousel (a few cards at a time, autoplay that pauses on hover, centered card, arrows and dots) and a marquee wall of one or two rows scrolling without end.]]></item>
+			<item><![CDATA[Testimonial Pro 1.0.0: Video testimonials: a YouTube or Vimeo link or a video file opens in a lightbox, from an image with a play button or a Play video link.]]></item>
+			<item><![CDATA[Testimonial Pro 1.0.0: A filter for grids and masonry, by categories or by rating.]]></item>
+			<item><![CDATA[Testimonial Pro 1.0.0: Structured data (JSON-LD) for search engines: the testimonials as reviews of a product, organization or local business, with the average rating.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>pkg_elemen</element>
+		<type>package</type>
 		<version>1.35.0</version>
 		<addition>
 			<item><![CDATA[Package: Before/After Pro 1.0.0, a new element: compare a before and an after image with a divider that is dragged, clicked or follows the mouse, a fade or side by side, with labels, handle styles, an intro movement, captions, full screen and several comparisons in a grid or with buttons, tabs or thumbnails.]]></item>

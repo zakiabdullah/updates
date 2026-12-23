@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<changelogs>
+	<changelog>
+		<element>elemen_testimonial_pro</element>
+		<type>plugin</type>
+		<version>1.0.0</version>
+		<addition>
+			<item><![CDATA[First release: customer quotes with a name, role, photo (or initials), company logo, star rating (halves too, or out of another number such as 9/10), date and source with a link; in a grid, masonry or as a large quote; Default, Muted, Outline, Glass or no cards, a quote mark, quote sizes and Read more for long quotes; star color and size, photo position, size and shape; an average rating summary with the number of reviews. Cards stay readable in sections of another tone.]]></item>
+			<item><![CDATA[A carousel (a few cards at a time, autoplay that pauses on hover, centered card, arrows and dots) and a marquee wall of one or two rows scrolling without end.]]></item>
+			<item><![CDATA[Video testimonials: a YouTube or Vimeo link or a video file opens in a lightbox, from an image with a play button or a Play video link.]]></item>
+			<item><![CDATA[A filter for grids and masonry, by categories or by rating.]]></item>
+			<item><![CDATA[Structured data (JSON-LD) for search engines: the testimonials as reviews of a product, organization or local business, with the average rating.]]></item>
+		</addition>
+	</changelog>
+</changelogs>
