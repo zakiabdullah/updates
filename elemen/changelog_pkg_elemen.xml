@@ -3,6 +3,20 @@
 	<changelog>
 		<element>pkg_elemen</element>
 		<type>package</type>
+		<version>1.37.0</version>
+		<addition>
+			<item><![CDATA[Package: Hotspot Pro 1.0.0, a new element: an image with markers that open a popup with a title, text, an image, a price and a link or Buy button; popups on hover or click that stay in view, a panel below the image on phones, a list of the hotspots, a tour with Previous and Next, markers that appear one by one and a position helper in the builder preview.]]></item>
+			<item><![CDATA[Hotspot Pro 1.0.0: First release: an image with hotspots placed in percent, each with a title, text, an image and a link or button in its popup. Markers as a dot (with a pulse), plus sign, number or icon (UIkit or Icon Pro), in the primary color, white, dark or any color, and per hotspot; the marker size and the popup width, style and side.]]></item>
+			<item><![CDATA[Hotspot Pro 1.0.0: Popups open on hover or click, one at a time, and stay inside the window. On phones they can open in a panel below the image.]]></item>
+			<item><![CDATA[Hotspot Pro 1.0.0: Keyboard and screen readers: markers are buttons that say whether their popup is open; Esc and a click outside close it. Without the script popups still open on hover and focus.]]></item>
+			<item><![CDATA[Hotspot Pro 1.0.0: In the builder preview a click on the image shows its position, for a new hotspot.]]></item>
+			<item><![CDATA[Hotspot Pro 1.0.0: A list of the hotspots next to or below the image, in step with the markers; a tour with Previous and Next buttons and the position (2 / 5); markers that appear one by one when the image scrolls into view; the image dimmed while a popup is open.]]></item>
+			<item><![CDATA[Hotspot Pro 1.0.0: Products: a price, with an old price crossed out, in the popup and the list, and a link or Buy button that can open in a new window.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>pkg_elemen</element>
+		<type>package</type>
 		<version>1.36.0</version>
 		<addition>
 			<item><![CDATA[Package: Testimonial Pro 1.0.0, a new element: customer quotes with star ratings, photos or initials, logos, dates, sources and videos, in a grid, masonry, carousel, scrolling wall or as a large quote, with a filter, an average rating summary, Read more for long quotes and structured data for search engines.]]></item>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<changelogs>
+	<changelog>
+		<element>elemen_hotspot_pro</element>
+		<type>plugin</type>
+		<version>1.0.0</version>
+		<addition>
+			<item><![CDATA[First release: an image with hotspots placed in percent, each with a title, text, an image and a link or button in its popup. Markers as a dot (with a pulse), plus sign, number or icon (UIkit or Icon Pro), in the primary color, white, dark or any color, and per hotspot; the marker size and the popup width, style and side.]]></item>
+			<item><![CDATA[Popups open on hover or click, one at a time, and stay inside the window. On phones they can open in a panel below the image.]]></item>
+			<item><![CDATA[Keyboard and screen readers: markers are buttons that say whether their popup is open; Esc and a click outside close it. Without the script popups still open on hover and focus.]]></item>
+			<item><![CDATA[In the builder preview a click on the image shows its position, for a new hotspot.]]></item>
+			<item><![CDATA[A list of the hotspots next to or below the image, in step with the markers; a tour with Previous and Next buttons and the position (2 / 5); markers that appear one by one when the image scrolls into view; the image dimmed while a popup is open.]]></item>
+			<item><![CDATA[Products: a price, with an old price crossed out, in the popup and the list, and a link or Buy button that can open in a new window.]]></item>
+		</addition>
+	</changelog>
+</changelogs>
