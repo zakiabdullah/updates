@@ -3,6 +3,19 @@
 	<changelog>
 		<element>pkg_elemen</element>
 		<type>package</type>
+		<version>1.35.0</version>
+		<addition>
+			<item><![CDATA[Package: Before/After Pro 1.0.0, a new element: compare a before and an after image with a divider that is dragged, clicked or follows the mouse, a fade or side by side, with labels, handle styles, an intro movement, captions, full screen and several comparisons in a grid or with buttons, tabs or thumbnails.]]></item>
+			<item><![CDATA[Before/After Pro 1.0.0: First release: compare a before and an after image with a divider that is dragged, moved with a click or follows the mouse, horizontal or vertical, with a start position, a fixed or automatic aspect ratio, Before and After labels (always or on hover), three handle styles with your own color and line width, an Icon Pro icon on the handle, and full keyboard and screen reader support.]]></item>
+			<item><![CDATA[Before/After Pro 1.0.0: Fade mode (on hover or click) and Side by side mode, and an option to show both images one above the other on phones.]]></item>
+			<item><![CDATA[Before/After Pro 1.0.0: An intro movement of the divider when the comparison scrolls into view.]]></item>
+			<item><![CDATA[Before/After Pro 1.0.0: Several comparisons in a grid, or one at a time with buttons, tabs or thumbnails.]]></item>
+			<item><![CDATA[Before/After Pro 1.0.0: Captions below each comparison and a full screen button.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>pkg_elemen</element>
+		<type>package</type>
 		<version>1.34.0</version>
 		<addition>
 			<item><![CDATA[Package: Pricing Pro 1.6.0: a comparison table (built from the features or custom rows, with a sticky head and a plan picker on phones), feature tips, automatic yearly savings, struck-through original prices and promo lines, yearly prices shown per month, a one-time option, Icon Pro icons and marks, a switch for up to three currencies and optional structured data.]]></item>

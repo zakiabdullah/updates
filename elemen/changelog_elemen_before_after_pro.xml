@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<changelogs>
+	<changelog>
+		<element>elemen_before_after_pro</element>
+		<type>plugin</type>
+		<version>1.0.0</version>
+		<addition>
+			<item><![CDATA[First release: compare a before and an after image with a divider that is dragged, moved with a click or follows the mouse, horizontal or vertical, with a start position, a fixed or automatic aspect ratio, Before and After labels (always or on hover), three handle styles with your own color and line width, an Icon Pro icon on the handle, and full keyboard and screen reader support.]]></item>
+			<item><![CDATA[Fade mode (on hover or click) and Side by side mode, and an option to show both images one above the other on phones.]]></item>
+			<item><![CDATA[An intro movement of the divider when the comparison scrolls into view.]]></item>
+			<item><![CDATA[Several comparisons in a grid, or one at a time with buttons, tabs or thumbnails.]]></item>
+			<item><![CDATA[Captions below each comparison and a full screen button.]]></item>
+		</addition>
+	</changelog>
+</changelogs>
