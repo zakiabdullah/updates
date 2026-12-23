@@ -3,6 +3,17 @@
 	<changelog>
 		<element>com_keymonsta</element>
 		<type>component</type>
+		<version>1.3.0</version>
+		<addition>
+			<item><![CDATA[Expiry reminders: customers get an email a set number of days before their license ends (30 and 7 by default) and once when it has ended. Each license gets each email once; an extended license starts again. Sent by the new scheduled task "KeyMonsta - Expiry Reminders" (the "Task - KeyMonsta" plugin, installed and removed with KeyMonsta), or with "Send due reminders now" on the dashboard.]]></item>
+			<item><![CDATA[Customer portal: a menu item type where customers sign in with a link sent to their email address (no password; the link works once, for one hour) and see their licenses, their state and expiry, and download the newest release each license allows. The answer never shows whether an address has licenses, sign-in requests are rate limited, and the page is never cached.]]></item>
+			<item><![CDATA[Options → Customers: reminder days and an optional renewal URL, shown in reminders and in the portal.]]></item>
+			<item><![CDATA[Dashboard cards for the reminders (what is missing to send them, last run, emails sent) and the portal; the last reminder on the license page.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>com_keymonsta</element>
+		<type>component</type>
 		<version>1.2.0</version>
 		<addition>
 			<item><![CDATA["Publish all" on the dashboard's Waiting to Publish card, after a confirmation.]]></item>
