@@ -3,6 +3,20 @@
 	<changelog>
 		<element>com_keymonsta</element>
 		<type>component</type>
+		<version>1.5.0</version>
+		<addition>
+			<item><![CDATA[Domain limit on licenses: how many live sites may download updates with a key. A site is added when it first downloads an update; when the license is full, other sites are refused. Test sites (localhost, .test, .local, staging.) never count, and www. is ignored. Existing licenses keep no limit; new ones get 1, which can be changed in Options → Domains and on each license.]]></item>
+			<item><![CDATA[Options → Domains → Require Domain, off by default: refuses downloads that do not tell their domain. Turn it on after customers have versions of your extensions that send it.]]></item>
+			<item><![CDATA[The license page lists the domains, with Remove. Customers see them in the portal and can remove one twice a year. The license list shows and searches domains, and the CSV has them.]]></item>
+			<item><![CDATA[For extensions: the download URL takes domain, and a new URL, server.check, tells why a key would be refused.]]></item>
+		</addition>
+		<change>
+			<item><![CDATA[The customer message links the customer portal, when there is one, instead of a direct download.]]></item>
+		</change>
+	</changelog>
+	<changelog>
+		<element>com_keymonsta</element>
+		<type>component</type>
 		<version>1.4.0</version>
 		<addition>
 			<item><![CDATA[Customer portal: "Get a new key" on each license that is not revoked, once an hour. The new key is shown once, the old key stops working at once, and the customer gets an email (without the key) saying so. The license page in the admin shows when the key was last changed.]]></item>
