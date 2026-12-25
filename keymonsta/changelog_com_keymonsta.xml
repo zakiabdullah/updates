@@ -3,6 +3,14 @@
 	<changelog>
 		<element>com_keymonsta</element>
 		<type>component</type>
+		<version>1.6.1</version>
+		<fix>
+			<item><![CDATA[The Payments card on the dashboard said "Ready to sell." when only people who manage KeyMonsta could buy: with one gateway live, it also counted products that only the gateway in test mode could sell. It now counts what customers see, and says so when that is nothing.]]></item>
+		</fix>
+	</changelog>
+	<changelog>
+		<element>com_keymonsta</element>
+		<type>component</type>
 		<version>1.6.0</version>
 		<addition>
 			<item><![CDATA[Selling online: a product with a price, a renewal price and a number of domains is on the new buy page (a menu item type). Customers need no account, and get the license key and a receipt by email.]]></item>
