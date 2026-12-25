@@ -3,6 +3,14 @@
 	<changelog>
 		<element>com_keymonsta</element>
 		<type>component</type>
+		<version>1.11.0</version>
+		<addition>
+			<item><![CDATA[Customers can download what they bought on the page they see after paying, without signing in. The button is there for 24 hours after a purchase or renewal; after that the download is in the portal.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>com_keymonsta</element>
+		<type>component</type>
 		<version>1.10.0</version>
 		<addition>
 			<item><![CDATA[Customers sign in to the portal with a six-digit code from the email, in the page they already have open. The link in the same email still works.]]></item>
