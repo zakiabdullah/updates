@@ -3,6 +3,16 @@
 	<changelog>
 		<element>com_keymonsta</element>
 		<type>component</type>
+		<version>1.10.0</version>
+		<addition>
+			<item><![CDATA[Customers sign in to the portal with a six-digit code from the email, in the page they already have open. The link in the same email still works.]]></item>
+			<item><![CDATA[Keep me signed in on this device: the portal then opens without an email for 30 days. Before a key is replaced or a website removed on such a device, a code is asked for.]]></item>
+			<item><![CDATA[The portal shows how many devices keep a customer signed in, and signs out on all of them.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>com_keymonsta</element>
+		<type>component</type>
 		<version>1.9.0</version>
 		<addition>
 			<item><![CDATA[A new customer portal: one row per license with what is left of its year, the download and its details, and a panel that asks to renew when a license ends within 30 days.]]></item>
