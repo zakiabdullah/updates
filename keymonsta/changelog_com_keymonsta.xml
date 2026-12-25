@@ -3,6 +3,21 @@
 	<changelog>
 		<element>com_keymonsta</element>
 		<type>component</type>
+		<version>1.8.0</version>
+		<addition>
+			<item><![CDATA[A new buy page: main products large at the top, the others in a list with icons, search and groups, and one switch for RM and US$.]]></item>
+			<item><![CDATA[Packages show what their products cost one by one, and customers who buy one product are offered the package that includes it. All amounts come from your own prices.]]></item>
+			<item><![CDATA[The order form shows what the customer gets and pays next to it, and the amount on the button.]]></item>
+			<item><![CDATA[Products have a short description, group, icon, Main Product and Included in. Products → Buy Page changes them for all products in one list.]]></item>
+			<item><![CDATA[The Buy Page menu item can say what customers need, e.g. the Joomla version.]]></item>
+		</addition>
+		<change>
+			<item><![CDATA[Buttons and colors of the buy page are its own; four CSS variables match them to your template.]]></item>
+		</change>
+	</changelog>
+	<changelog>
+		<element>com_keymonsta</element>
+		<type>component</type>
 		<version>1.7.0</version>
 		<addition>
 			<item><![CDATA[A new dashboard: sales of this month and the five months before in each currency, the latest orders, and a list of what needs your attention, each with the button that solves it.]]></item>
