@@ -3,6 +3,24 @@
 	<changelog>
 		<element>com_keymonsta</element>
 		<type>component</type>
+		<version>1.7.0</version>
+		<addition>
+			<item><![CDATA[A new dashboard: sales of this month and the five months before in each currency, the latest orders, and a list of what needs your attention, each with the button that solves it.]]></item>
+			<item><![CDATA[Before you sell, a list of seven steps shows what is done and what is next, with what customers will see. Go live is offered when all of them are done.]]></item>
+			<item><![CDATA[Set up the tasks: KeyMonsta makes the three scheduled tasks for you, or turns them on. Tasks that you already have stay as they are.]]></item>
+			<item><![CDATA[Check the key: asks Stripe if it accepts the key and lets KeyMonsta read what it needs. No payment is made.]]></item>
+			<item><![CDATA[Test purchase: shows whether the order was paid, the license made and emailed, the refund revoked it, and whether Stripe's own notices arrived.]]></item>
+			<item><![CDATA[The settings show when the last live notice from Stripe arrived.]]></item>
+		</addition>
+		<change>
+			<item><![CDATA[Off, Test and Live ask before they change anything.]]></item>
+			<item><![CDATA[Addresses, storage, the upload API and task details moved to "Settings and addresses" on the dashboard.]]></item>
+			<item><![CDATA[Options → Payments always shows Stripe's keys, so they can be entered before going live.]]></item>
+		</change>
+	</changelog>
+	<changelog>
+		<element>com_keymonsta</element>
+		<type>component</type>
 		<version>1.6.1</version>
 		<fix>
 			<item><![CDATA[The Payments card on the dashboard said "Ready to sell." when only people who manage KeyMonsta could buy: with one gateway live, it also counted products that only the gateway in test mode could sell. It now counts what customers see, and says so when that is nothing.]]></item>
