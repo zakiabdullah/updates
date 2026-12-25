@@ -3,6 +3,20 @@
 	<changelog>
 		<element>com_keymonsta</element>
 		<type>component</type>
+		<version>1.9.0</version>
+		<addition>
+			<item><![CDATA[A new customer portal: one row per license with what is left of its year, the download and its details, and a panel that asks to renew when a license ends within 30 days.]]></item>
+			<item><![CDATA[The portal shows what a renewal costs, what is new in the version a customer can download, and all purchases. Email receipt sends the receipt again to the customer's own address.]]></item>
+			<item><![CDATA[After a purchase, the order page says how to install, enter the key and update.]]></item>
+		</addition>
+		<change>
+			<item><![CDATA[With YOOtheme Pro, the buttons, fields and panels of the buy page, portal, renewal and order pages are now YOOtheme's own, so they follow the style you choose there. With other templates they keep KeyMonsta's look, in the main color of Cassiopeia if that is your template.]]></item>
+			<item><![CDATA[A new key or a move to another website is confirmed on the page itself, not in a browser window.]]></item>
+		</change>
+	</changelog>
+	<changelog>
+		<element>com_keymonsta</element>
+		<type>component</type>
 		<version>1.8.0</version>
 		<addition>
 			<item><![CDATA[A new buy page: main products large at the top, the others in a list with icons, search and groups, and one switch for RM and US$.]]></item>
