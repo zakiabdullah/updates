@@ -3,6 +3,23 @@
 	<changelog>
 		<element>com_keymonsta</element>
 		<type>component</type>
+		<version>1.6.0</version>
+		<addition>
+			<item><![CDATA[Selling online: a product with a price, a renewal price and a number of domains is on the new buy page (a menu item type). Customers need no account, and get the license key and a receipt by email.]]></item>
+			<item><![CDATA[Two payment gateways, used alone or together: toyyibPay for Malaysian online banking (FPX) in RM, and Stripe for cards in RM and US$. A product can have a price in each currency.]]></item>
+			<item><![CDATA[Refunds in Stripe: a full refund revokes the license that was bought. A refunded renewal, a license that was renewed since and a disputed payment are flagged for you to decide.]]></item>
+			<item><![CDATA[Renewals: customers renew with the Renew button in the portal and in expiry reminders, without signing in. The same license gets another year, from its end or from the payment if it had ended; its key and domains stay the same. The Renewal URL option, when set, is still used instead.]]></item>
+			<item><![CDATA[A license is only made or extended after the gateway itself confirms the payment and its amount, and only once per order, however many notices arrive.]]></item>
+			<item><![CDATA[Orders in the admin: status, payment, license, search and filters, Check Payment, and which orders need attention.]]></item>
+			<item><![CDATA[The scheduled task "KeyMonsta - Check Orders" finishes orders whose notice did not arrive or whose email failed, and closes orders that were not paid in three days.]]></item>
+			<item><![CDATA[Options → Payments, with a test mode for each gateway in which only people who manage KeyMonsta can buy.]]></item>
+			<item><![CDATA[A Payments card on the dashboard shows what is still missing, and turns each gateway off, to test or live. Stripe is first on the buy page; toyyibPay is optional.]]></item>
+			<item><![CDATA[Note: toyyibPay has not been tested with a real toyyibPay account yet. Try it in test mode before you use it live.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>com_keymonsta</element>
+		<type>component</type>
 		<version>1.5.0</version>
 		<addition>
 			<item><![CDATA[Domain limit on licenses: how many live sites may download updates with a key. A site is added when it first downloads an update; when the license is full, other sites are refused. Test sites (localhost, .test, .local, staging.) never count, and www. is ignored. Existing licenses keep no limit; new ones get 1, which can be changed in Options → Domains and on each license.]]></item>
