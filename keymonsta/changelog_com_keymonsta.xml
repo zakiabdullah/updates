@@ -3,6 +3,16 @@
 	<changelog>
 		<element>com_keymonsta</element>
 		<type>component</type>
+		<version>1.15.0</version>
+		<addition>
+			<item><![CDATA[Upgrades: a customer with a license of a product that is **Included in** a package can upgrade to the package in the portal. They pay its price less the unused part of what they paid, counted by the days left, and get a new key with a full year.]]></item>
+			<item><![CDATA[After an upgrade the old licenses work until they end, without reminders, new version emails or a renewal link, and count only once. A refund of the upgrade revokes its license and undoes this.]]></item>
+			<item><![CDATA[The receipt, the order page, the orders list and the page of a license show the upgrade.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>com_keymonsta</element>
+		<type>component</type>
 		<version>1.14.2</version>
 		<fix>
 			<item><![CDATA[Buy page: the answer to **What if I do not renew?** said that downloads stop. Customers can still download the versions that came out before their license ended.]]></item>
