@@ -3,6 +3,14 @@
 	<changelog>
 		<element>com_keymonsta</element>
 		<type>component</type>
+		<version>1.14.2</version>
+		<fix>
+			<item><![CDATA[Buy page: the answer to **What if I do not renew?** said that downloads stop. Customers can still download the versions that came out before their license ended.]]></item>
+		</fix>
+	</changelog>
+	<changelog>
+		<element>com_keymonsta</element>
+		<type>component</type>
 		<version>1.14.1</version>
 		<fix>
 			<item><![CDATA[The buy page and the customer portal use the **Meta Description** of their menu item, and the buy page its **Robots** setting. The page of one product has its short description for search engines.]]></item>
