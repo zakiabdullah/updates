@@ -3,6 +3,15 @@
 	<changelog>
 		<element>com_keymonsta</element>
 		<type>component</type>
+		<version>1.14.1</version>
+		<fix>
+			<item><![CDATA[The buy page and the customer portal use the **Meta Description** of their menu item, and the buy page its **Robots** setting. The page of one product has its short description for search engines.]]></item>
+			<item><![CDATA[The browser title of the buy page, portal and order pages has the site name when Global Configuration says so. Remove the site name if you typed it in the **Browser Page Title** of these menu items.]]></item>
+		</fix>
+	</changelog>
+	<changelog>
+		<element>com_keymonsta</element>
+		<type>component</type>
 		<version>1.14.0</version>
 		<addition>
 			<item><![CDATA[Private notes about a customer, on the customer's page. The customers list marks who has a note, and its search also finds words in the notes. When the email address on a customer's only license is corrected, the note goes along.]]></item>
