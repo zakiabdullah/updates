@@ -3,6 +3,14 @@
 	<changelog>
 		<element>com_keymonsta</element>
 		<type>component</type>
+		<version>1.14.0</version>
+		<addition>
+			<item><![CDATA[Private notes about a customer, on the customer's page. The customers list marks who has a note, and its search also finds words in the notes. When the email address on a customer's only license is corrected, the note goes along.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>com_keymonsta</element>
+		<type>component</type>
 		<version>1.13.0</version>
 		<addition>
 			<item><![CDATA[Customers: a new page with one row per customer, with their licenses, products, domains, what they paid, the next expiry and since when. Search by name, email, order, domain or a whole key, filter by product or by who has an active license, and export the list to CSV.]]></item>
