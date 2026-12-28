@@ -2,17 +2,17 @@
 <updates>
 	<update>
 		<name>KeyMonsta</name>
-		<description>KeyMonsta 1.17.0</description>
+		<description>KeyMonsta 1.17.1</description>
 		<element>com_keymonsta</element>
 		<type>component</type>
 		<client>administrator</client>
-		<version>1.17.0</version>
+		<version>1.17.1</version>
 		<infourl title="KeyMonsta">https://webmonsta.com</infourl>
 		<changelogurl>https://updates.webmonsta.com/keymonsta/changelog_com_keymonsta.xml</changelogurl>
 		<downloads>
-			<downloadurl type="full" format="zip">https://updates.webmonsta.com/keymonsta/com_keymonsta-1.17.0.zip</downloadurl>
+			<downloadurl type="full" format="zip">https://updates.webmonsta.com/keymonsta/com_keymonsta-1.17.1.zip</downloadurl>
 		</downloads>
-		<sha512>2a8b418dae0db7a68348c227c64b32d3f4488928a11fb46473017aa4940255d6edf2dfcf511accf0a8a4b63d6659a49f6705a4ec7a190c73013edd80b0a7c241</sha512>
+		<sha512>68ff277e23cf8f782ad4120faeaf9dc25b5c99c0346212f16469490371ba4bcbcb31690bc26b6252d9c8df99158bfd8c90c993d710588e2c3076568c279c8990</sha512>
 		<targetplatform name="joomla" version="(5\.[4-9]|6)\..*"/>
 		<php_minimum>8.2</php_minimum>
 		<maintainer>WebMonsta</maintainer>

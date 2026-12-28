@@ -3,6 +3,14 @@
 	<changelog>
 		<element>com_keymonsta</element>
 		<type>component</type>
+		<version>1.17.1</version>
+		<change>
+			<item><![CDATA[Orders: a customer who goes back from Stripe's payment page without paying now reads that the payment was not completed and that nothing was charged, with **Pay now** as the button. The page asks Stripe first, so someone who did pay is not told to pay again. Payment pages opened before this version work as before.]]></item>
+		</change>
+	</changelog>
+	<changelog>
+		<element>com_keymonsta</element>
+		<type>component</type>
 		<version>1.17.0</version>
 		<addition>
 			<item><![CDATA[Refunds: when the whole payment of an order is given back in Stripe, the customer gets an email with the amount, the order and, if its license was revoked, which key stopped working. A part refund and orders that were refunded before this version send nothing.]]></item>
