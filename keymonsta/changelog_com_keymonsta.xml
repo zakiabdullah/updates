@@ -3,6 +3,19 @@
 	<changelog>
 		<element>com_keymonsta</element>
 		<type>component</type>
+		<version>1.16.0</version>
+		<addition>
+			<item><![CDATA[Special prices: a product can have a lower price in RM and US$ with a last day and a name, such as Launch price. The buy page shows the normal price crossed out, what is saved and until when. After the last day the normal price returns by itself. Renewals keep their own price.]]></item>
+			<item><![CDATA[Demo and Details links for each product, on the buy page and in the order form. They can be set for all products at once in **Products → Buy Page**.]]></item>
+			<item><![CDATA[Options → Payments: links to your terms of sale and refund policy, shown under the pay button.]]></item>
+		</addition>
+		<change>
+			<item><![CDATA[The order form names the currencies: **Pay by card in** Malaysian ringgit (RM) or US dollars (US$), instead of **Card** twice.]]></item>
+		</change>
+	</changelog>
+	<changelog>
+		<element>com_keymonsta</element>
+		<type>component</type>
 		<version>1.15.0</version>
 		<addition>
 			<item><![CDATA[Upgrades: a customer with a license of a product that is **Included in** a package can upgrade to the package in the portal. They pay its price less the unused part of what they paid, counted by the days left, and get a new key with a full year.]]></item>
