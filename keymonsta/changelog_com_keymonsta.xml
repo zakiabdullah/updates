@@ -3,6 +3,19 @@
 	<changelog>
 		<element>com_keymonsta</element>
 		<type>component</type>
+		<version>1.16.1</version>
+		<fix>
+			<item><![CDATA[Upgrades: with a special price, the upgrade page and the portal called it the normal price. They now show the normal price, the special price and its last day. The amount to pay was right and does not change.]]></item>
+			<item><![CDATA[The page of an upgrade order calls the price of that day **Price**, not **Normal price**.]]></item>
+			<item><![CDATA[Options → Payments: a wrong link to the terms or the refund policy was saved without a warning and then not shown to customers. It is now refused with an explanation.]]></item>
+		</fix>
+		<change>
+			<item><![CDATA[The empty fields of these links no longer contain an example, which looked like a filled-in value.]]></item>
+		</change>
+	</changelog>
+	<changelog>
+		<element>com_keymonsta</element>
+		<type>component</type>
 		<version>1.16.0</version>
 		<addition>
 			<item><![CDATA[Special prices: a product can have a lower price in RM and US$ with a last day and a name, such as Launch price. The buy page shows the normal price crossed out, what is saved and until when. After the last day the normal price returns by itself. Renewals keep their own price.]]></item>
