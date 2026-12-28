@@ -3,6 +3,17 @@
 	<changelog>
 		<element>com_keymonsta</element>
 		<type>component</type>
+		<version>1.17.0</version>
+		<addition>
+			<item><![CDATA[Refunds: when the whole payment of an order is given back in Stripe, the customer gets an email with the amount, the order and, if its license was revoked, which key stopped working. A part refund and orders that were refunded before this version send nothing.]]></item>
+		</addition>
+		<fix>
+			<item><![CDATA[Portal: the steps to install and to enter the key no longer show when there is nothing to download, such as after a refund of the only license.]]></item>
+		</fix>
+	</changelog>
+	<changelog>
+		<element>com_keymonsta</element>
+		<type>component</type>
 		<version>1.16.1</version>
 		<fix>
 			<item><![CDATA[Upgrades: with a special price, the upgrade page and the portal called it the normal price. They now show the normal price, the special price and its last day. The amount to pay was right and does not change.]]></item>
