@@ -3,6 +3,14 @@
 	<changelog>
 		<element>com_keymonsta</element>
 		<type>component</type>
+		<version>1.18.0</version>
+		<addition>
+			<item><![CDATA[Buy page: a product can be announced before it is for sale. Turn on **Coming Soon** in the product: the list shows it with its description and links and the words Coming soon, without a price or a button. It needs no price and no release, and it does not count in what a package saves.]]></item>
+		</addition>
+	</changelog>
+	<changelog>
+		<element>com_keymonsta</element>
+		<type>component</type>
 		<version>1.17.1</version>
 		<change>
 			<item><![CDATA[Orders: a customer who goes back from Stripe's payment page without paying now reads that the payment was not completed and that nothing was charged, with **Pay now** as the button. The page asks Stripe first, so someone who did pay is not told to pay again. Payment pages opened before this version work as before.]]></item>
